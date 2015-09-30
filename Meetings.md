@@ -10,6 +10,6 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
-* [August 27, 2015](Notes/20150827) Topics: MPIR
-* [August 13, 2015](Notes/20150813) Topics: QMPI, MPIR
-* [July 30, 2015](Notes/20150730) Topics: Handles Interface, QMPI
+* [August 27, 2015](Notes-2015-08-27) Topics: MPIR
+* [August 13, 2015](Notes-2015-08-13) Topics: QMPI, MPIR
+* [July 30, 2015](Notes-2015-07-30) Topics: Handles Interface, QMPI
