@@ -8,7 +8,7 @@ Join us!
 
 * __Mailing List__
 
-To sign up for the working group email list, please vist  [http://lists.mpi-forum.org/](http://lists.mpi-forum.org/). This page also contains a complete archive with all previous emails. The name of the email list is  mpi3-tools@lists.mpi-forum.org.
+To sign up for the working group email list, please vist  [http://lists.mpi-forum.org/](http://lists.mpi-forum.org/). This page also contains a complete archive with all previous emails. The name of the email list is  mpiwg-tools@lists.mpi-forum.org.
 
 * __Meetings__
 
