@@ -1,0 +1,15 @@
+Regular Bi-Weekly Meeting by Phone or Webex
+===========================================
+
+* Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
+* Next meeting - October 8, 2015, 11am US Eastern time
+
+    [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m2c3f15fb156cb498d61af2e40e4da26b)
+
+    Webex meeting password: tool
+
+Past Meeting Notes
+==================
+* [August 27, 2015](Notes/20150827) Topics: MPIR
+* [August 13, 2015](Notes/20150813) Topics: QMPI, MPIR
+* [July 30, 2015](Notes/20150730) Topics: Handles Interface, QMPI
