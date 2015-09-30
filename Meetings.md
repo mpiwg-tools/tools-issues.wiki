@@ -1,5 +1,5 @@
 Regular Bi-Weekly Meeting by Phone or Webex
-===========================================
+-------------------------------------------
 
 * Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
 * Next meeting - October 8, 2015, 11am US Eastern time
@@ -9,7 +9,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
     Webex meeting password: tool
 
 Past Meeting Notes
-==================
+------------------
 * [August 27, 2015](Notes/20150827) Topics: MPIR
 * [August 13, 2015](Notes/20150813) Topics: QMPI, MPIR
 * [July 30, 2015](Notes/20150730) Topics: Handles Interface, QMPI
