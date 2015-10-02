@@ -10,6 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [September 25, 2015](Notes-2015-09-25) Topics: MPC, QMPI
 * [September 24, 2015](Notes-2015-09-24) Topics: Reading of [Ticket #484](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/484) aka. [issue #5](https://github.com/mpi-forum/mpi-issues/issues/5)
 * [August 27, 2015](Notes-2015-08-27) Topics: MPIR
 * [August 13, 2015](Notes-2015-08-13) Topics: QMPI, MPIR
