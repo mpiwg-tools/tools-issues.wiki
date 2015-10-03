@@ -2,7 +2,7 @@
 
 ## Motivation
 
-While the PMPI has served its purpose well over the years, several drawback have led to a redesign:
+While the PMPI interface has served its purpose well over the years, several drawback have led to a redesign:
 
 * Weak symbol interception is OS dependent
 * Limits interception to a single tool
