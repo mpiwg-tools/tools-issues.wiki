@@ -1,6 +1,6 @@
 ### Active Topics
 
-* [Replacement for PMPI](https://github.com/mpiwg-tools/tools-issues/wiki/Interface-to-Replace-PMPI)
+* [[Interface to Replace PMPI]]
 * Process Acquisition Interface
 
 ### Active Issues
