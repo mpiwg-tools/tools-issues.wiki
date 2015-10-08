@@ -6,4 +6,4 @@
 ### Active Issues
 
 * [#5: MPIR_being_debugged](mpi-forum/mpi-issues#5)
-* [#6: MPIR line numbers](mpi-forum/mpi-issues#6)
+* [#2: MPIR line numbers](mpiwg-tools/mpi-issues#2)
