@@ -2,7 +2,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - October 8, 2015, 11am US Eastern time
+* Next meeting - October 22, 2015, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m2c3f15fb156cb498d61af2e40e4da26b)
 
@@ -10,6 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [October 8, 2015](Notes-2015-10-08) Topics: MPC, MPIR, github workflow
 * [September 25, 2015](Notes-2015-09-25) Topics: MPC, QMPI
 * [September 24, 2015](Notes-2015-09-24) Topics: Reading of [Ticket #484](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/484) aka. [issue #5](https://github.com/mpi-forum/mpi-issues/issues/5)
 * [August 27, 2015](Notes-2015-08-27) Topics: MPIR
