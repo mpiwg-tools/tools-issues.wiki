@@ -5,5 +5,5 @@
 
 ### Active Issues
 
-* [forum#5: MPIR_being_debugged](mpi-forum/mpi-issues#5)
-* [toolswg#2: MPIR line numbers](mpiwg-tools/mpi-issues#2)
+* [MPIR_being_debugged](mpi-forum/mpi-issues#5)
+* [MPIR line numbers](mpiwg-tools/mpi-issues#2)
