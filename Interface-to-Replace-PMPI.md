@@ -23,7 +23,7 @@ A replacement interface should fulfill the following requirements
 
 ## Related tickets/issues
 
-no ticket opened yet.
+[Issue #1](https://github.com/mpiwg-tools/tools-issues/issues/1)
 
 ## State of discussion
 
