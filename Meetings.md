@@ -10,7 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
-* [December 3, 2015](Notes-2015-12-03) Topics: The Future, MPIR, Forum agenda/procedures/github, PERUSE
+* [December 3, 2015](Notes-2015-12-03) Topics: The Future, MPIR, Forum agenda/procedures/github, [Issue #6](https://github.com/mpi-forum/mpi-issues/issues/6) PERUSE
 * [November 5, 2015](Notes-2015-11-05) Topics: MPIR, Forum agenda/procedures/github, [Issue #4](https://github.com/mpiwg-tools/tools-issues/issues/4)
 * [October 22, 2015](Notes-2015-10-22) Topics: MPIR, [Ticket #414](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/414), QMPI
 * [October 8, 2015](Notes-2015-10-08) Topics: MPC, MPIR, github workflow
