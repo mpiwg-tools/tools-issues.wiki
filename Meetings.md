@@ -10,7 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
-* [December 8, 2015 - Forum meeting](Notes-2015-12-08)
+* [December 8, 2015 - Forum meeting](Notes-2015-12-08) Topics: Old Trac tickets
 * [December 7, 2015 - Forum meeting](Notes-2015-12-07) Topics: MPIR, PMI, PERUSE
 * [December 3, 2015](Notes-2015-12-03) Topics: The Future, MPIR, Forum agenda/procedures/github, [Issue #6](https://github.com/mpi-forum/mpi-issues/issues/6) PERUSE
 * [November 5, 2015](Notes-2015-11-05) Topics: MPIR, Forum agenda/procedures/github, [Issue #4](https://github.com/mpiwg-tools/tools-issues/issues/4)
