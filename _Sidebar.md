@@ -5,6 +5,7 @@
 
 * [[Interface to Replace PMPI]]
 * Process Acquisition Interface
+* [[MPI_T Events]]
 
 ##### Active Issues
 
