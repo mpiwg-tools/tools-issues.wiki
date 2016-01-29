@@ -10,7 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
-* [January 28, 2016](Notes-2016-01-28) Topics: Logically Concurrent Message Scenario, PERUSE-Successor, Piggybacking
+* [January 28, 2016](Notes-2016-01-28) Topics: Logically Concurrent Messages, PERUSE-Successor, Piggybacking
 * [January 14, 2016](Notes-2016-1-14) Topics: Handles Interface, MPIR 
 * [December 17, 2015](Notes-2015-12-17) Topics: Handles Interface 
 * [December 8, 2015 - Forum meeting](Notes-2015-12-08) Topics: Old Trac tickets
