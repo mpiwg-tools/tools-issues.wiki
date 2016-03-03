@@ -40,3 +40,6 @@ These are the "cleaned up" notes from the Tools WG meet discussing the design fo
 	- What if an MPI Ojbect is freed, is the buffer still valid?
 		○ Yes, because MPI implementaiton can keep it around until it is no longer needed
 		○ You may want to decode events in that buffer even after it is freed
+
+
+These are pictures of the white board from the meeting.
