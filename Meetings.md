@@ -1,0 +1,26 @@
+Regular Bi-Weekly Meeting by Phone or Webex
+-------------------------------------------
+
+* Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
+* Next meeting - January 28, 2016, 11am US Eastern time
+
+    [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m2c3f15fb156cb498d61af2e40e4da26b)
+
+    Webex meeting password: tool
+
+Past Meeting Notes
+------------------
+* [January 28, 2016](Notes-2016-01-28) Topics: Logically Concurrent Messages, PERUSE-Successor, Piggybacking
+* [January 14, 2016](Notes-2016-01-14) Topics: Handles Interface, MPIR 
+* [December 17, 2015](Notes-2015-12-17) Topics: Handles Interface 
+* [December 8, 2015 - Forum meeting](Notes-2015-12-08) Topics: Old Trac tickets
+* [December 7, 2015 - Forum meeting](Notes-2015-12-07) Topics: MPIR, PMI, PERUSE
+* [December 3, 2015](Notes-2015-12-03) Topics: The Future, MPIR, Forum agenda/procedures/github, [Issue #6](https://github.com/mpi-forum/mpi-issues/issues/6) PERUSE
+* [November 5, 2015](Notes-2015-11-05) Topics: MPIR, Forum agenda/procedures/github, [Issue #4](https://github.com/mpiwg-tools/tools-issues/issues/4)
+* [October 22, 2015](Notes-2015-10-22) Topics: MPIR, [Ticket #414](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/414), QMPI
+* [October 8, 2015](Notes-2015-10-08) Topics: MPC, MPIR, github workflow
+* [September 25, 2015](Notes-2015-09-25) Topics: MPC, QMPI
+* [September 24, 2015](Notes-2015-09-24) Topics: Reading of [Ticket #484](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/484) aka. [issue #5](https://github.com/mpi-forum/mpi-issues/issues/5)
+* [August 27, 2015](Notes-2015-08-27) Topics: MPIR
+* [August 13, 2015](Notes-2015-08-13) Topics: QMPI, MPIR
+* [July 30, 2015](Notes-2015-07-30) Topics: Handles Interface, QMPI

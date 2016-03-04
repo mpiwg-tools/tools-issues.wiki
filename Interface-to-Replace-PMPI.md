@@ -1,3 +1,31 @@
-See [current version of slide deck](https://github.com/mpiwg-tools/tools-issues/files/4046/2015-07-02-qmpi-summary-presentation-to-tools-wg.2.pdf)
+# A replacement of the PMPI interface
 
-[test](attachments/2015-07-02-qmpi-summary-presentation-to-tools-wg.2.pdf)
+## Motivation
+
+While the PMPI interface has served its purpose well over the years, several drawback have led to a redesign:
+
+* Weak symbol interception is OS dependent
+* Limits interception to a single tool
+* Tool is forced to be monolithic (single shared library)
+
+## Requirements
+
+A replacement interface should fulfill the following requirements
+
+* No loss of functionality compared to existing PMPI
+    * Complete coverage of MPI functions (except where exempted already in MPI-3)
+    * Complete coverage of tool functionality (wrapping, changes to parameters, changes to routines, etc.)
+    * Complete coverage of language bindings (C, mpif.h, use mpi, use mpi_f08)
+* Support multiple tools/libraries to attach
+* Low to no overhead when no tool/library is attached
+* Tools/libraries can be implemented in C (in one place) regardless of the language bindings intercepted
+* Integration of MPI thread support
+
+## Related tickets/issues
+
+[Issue #1](https://github.com/mpiwg-tools/tools-issues/issues/1)
+
+## State of discussion
+
+The current state of the discussion is kept in a [slide deck](attachments/pmpi_replacement_summary.pdf).
+_Note: The slide deck is not designed to be read without further explanation._
