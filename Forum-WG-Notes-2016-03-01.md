@@ -43,4 +43,4 @@ These are the "cleaned up" notes from the Tools WG meet discussing the design fo
 
 
 These are pictures of the white board from the meeting.
-[Picture 1](attachments/boardMarch2016.jpg)
+[Picture 1](attachments/boardMarch2016.JPG)
