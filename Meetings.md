@@ -2,7 +2,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - January 28, 2016, 11am US Eastern time
+* Next meeting - March 24, 2016, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m2c3f15fb156cb498d61af2e40e4da26b)
 
@@ -10,6 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [March 10, 2016](Notes-2016-03-10) Topics: Handles Interface, PMIx debugger launch, MPIR
 * [January 28, 2016](Notes-2016-01-28) Topics: Logically Concurrent Messages, PERUSE-Successor, Piggybacking
 * [January 14, 2016](Notes-2016-01-14) Topics: Handles Interface, MPIR 
 * [December 17, 2015](Notes-2015-12-17) Topics: Handles Interface 
