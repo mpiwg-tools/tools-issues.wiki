@@ -11,7 +11,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 Past Meeting Notes
 ------------------
 * [March 10, 2016](Notes-2016-03-10) Topics: Handles Interface, PMIx debugger launch, MPIR
-* [March 1, 2016](Forum-WG-Notes-2016-03-01) Topics: MPIT Events
+* [March 1, 2016](Notes-2016-03-01) Topics: MPIT Events
 * [January 28, 2016](Notes-2016-01-28) Topics: Logically Concurrent Messages, PERUSE-Successor, Piggybacking
 * [January 14, 2016](Notes-2016-01-14) Topics: Handles Interface, MPIR 
 * [December 17, 2015](Notes-2015-12-17) Topics: Handles Interface 
