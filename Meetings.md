@@ -4,7 +4,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 * Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
 * Next meeting - April 14, 2016, 11am US Eastern time
 
-    [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=mdb26211e98b4902edaa9a10691e8617e)
+    [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m0fb3e4a68162bff5874849e4700b806a)
 
     Webex meeting password: tooltool
 
