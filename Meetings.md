@@ -2,7 +2,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - March 24, 2016, 11am US Eastern time
+* Next meeting - April 14, 2016, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m2c3f15fb156cb498d61af2e40e4da26b)
 
