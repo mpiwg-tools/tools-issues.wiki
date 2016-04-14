@@ -11,4 +11,4 @@
 - [March 1, 2016 Forum WG Meeting Notes](Notes-2016-03-01) 
 
 #### References
-- MPI Peruse Spec 2.0
+- [MPI Peruse Spec 2.0](attachments/MPI-Peruse2.0.pdf)
