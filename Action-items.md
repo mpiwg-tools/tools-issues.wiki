@@ -8,5 +8,5 @@ none.
 
 #### Completed
 
-* Marc-Andre to update tools-issues#8 with state of discussion.
-* Jeff to link Sessions discussion on timers/global time to #8.
+* Marc-Andre to update [timer ticket](../../issues/8) with state of discussion.
+* Jeff to link Sessions discussion on timers/global time to [timer ticket](../../issues/8).
