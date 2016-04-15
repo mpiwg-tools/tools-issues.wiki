@@ -10,6 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [April 14, 2016](Notes-2016-04-14) Topics: Hi-res timer, MPI_T Events
 * [March 24, 2016](Notes-2016-03-24) Topics: Open Tickets, Hi-res Timers, MPI_T Events
 * [March 10, 2016](Notes-2016-03-10) Topics: Handles Interface, PMIx debugger launch, MPIR
 * [March 1, 2016](Notes-2016-03-01) Topics: MPIT Events
