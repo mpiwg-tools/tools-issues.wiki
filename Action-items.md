@@ -1,7 +1,7 @@
 #### Open
 
-* Nathan to document current implementation requirements of Open-MPI [[on wiki page|MPI_T-Events]].
-* Marc-Andre to ask for input on requirements in tool community and document it [[on wiki page|MPI_T-Events]].
+* Nathan to document current implementation requirements of PERUSE in Open-MPI [[on wiki page|MPI_T-Events]].
+* Marc-Andre to ask for input on callback requirements in tool community and document it [[on wiki page|MPI_T-Events]].
 
 #### Completed
 
