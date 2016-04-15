@@ -1,6 +1,6 @@
 #### New
-* Nathan to document current implementation requirements of Open-MPI on wiki page. [[MPI_T-Events]]
-* Marc-Andre to ask for input on requirements in tool community and document it  on wiki page [[MPI_T-Events]]
+* Nathan to document current implementation requirements of Open-MPI [[on wiki page|MPI_T-Events]].
+* Marc-Andre to ask for input on requirements in tool community and document it [[on wiki page|MPI_T-Events]].
 
 #### On-going
 
