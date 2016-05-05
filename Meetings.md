@@ -1,8 +1,8 @@
 Regular Bi-Weekly Meeting by Phone or Webex
 -------------------------------------------
 
-* Every other Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - April 14, 2016, 11am US Eastern time
+* Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
+* Next meeting - May 12, 2016, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m0fb3e4a68162bff5874849e4700b806a)
 
@@ -10,6 +10,7 @@ Regular Bi-Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [May 5, 2016](Notes-2016-05-05) Topics: MPIR 2, PMIX debugger launch
 * [April 14, 2016](Notes-2016-04-14) Topics: Hi-res timer, MPI_T Events
 * [April 7, 2016](Notes-2016-04-07) Topics: PMIX, launching debugger daemons
 * [March 24, 2016](Notes-2016-03-24) Topics: Open Tickets, Hi-res Timers, MPI_T Events
