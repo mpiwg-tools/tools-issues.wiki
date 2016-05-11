@@ -1,18 +1,28 @@
-#### Requirements
+#### Interface Requirements
 - Should cover the capabilities of current MPI Peruse implementations
 - Should be thread safe
 
+#### Callback requirements (adopted from PERUSE for now)
+- When a callback is invoked, it is undefined if the MPI library is under a lock or not and the callback code should not make any assumptions about the lock state of the MPI library
+- Callbacks should be prepared to be invoked from different threads when used with MPI implementations with independent progress engine using internal system threads
+- Callbacks should be signal safe as some MPI libraries use signals for their progress engine and the callback can be invoked from within a signal handler
+- Callbacks should not make any MPI library calls with the exception of MPI_Wtime() and MPI_Wtick() (or a new timing routine. What about MPI_T functions?)
+- Callbacks should not hold any locks that are placed around MPI calls in the main code.
+- Callbacks should be limited to read-only operations on MPI_T event handles.
+
 #### State of discussion
-- Callbacks may be triggered on different threads than the one that registered for this event
-  - All communication events may trigger callbacks on the progress thread
-  - Progress thread should either have an exclusive stream for each thread that registered for an event, or a shared stream.
-- Callback info must enable unambiguous identification to which thread/process it belongs
+- Callback info must enable unambiguous identification to which thread/process it belongs to
 - The callback information should contain pointer (void*) to tool-specific storage that was provided to MPI by the tool during event registration
 
 - Support different event modes
   - Synchronous: The event-specific callback is triggered and the tool can consume the callback information directly.
   - Asynchronous: Event information is buffered and callback information may comprise more than one event (events need timestamps)
     - use a ring-buffer? how to handle overflows?
+
+#### Open Questions
+- How to describe the datatype provided callback information, if there are no predefined/standardized events
+- Should we semantically connect events through the definition of stages? How would those stages be queried?
+- Should event system be initialized with `MPI_T_init_thread()` directly or require some other explicit initialization?
 
 #### Meeting Notes
 - [April 14, 2016 Meeting Notes](Notes-2016-04-14)
