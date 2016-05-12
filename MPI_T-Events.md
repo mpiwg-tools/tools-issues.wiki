@@ -6,7 +6,7 @@
 - When a callback is invoked, it is undefined if the MPI library is under a lock or not and the callback code should not make any assumptions about the lock state of the MPI library
 - Callbacks should be prepared to be invoked from different threads when used with MPI implementations with independent progress engine using internal system threads
 - Callbacks should be signal safe as some MPI libraries use signals for their progress engine and the callback can be invoked from within a signal handler
-- Callbacks should not make any MPI library calls with the exception of MPI_Wtime() and MPI_Wtick() (or a new timing routine. What about MPI_T functions?)
+- Callbacks should not make any MPI library calls with the exception of MPI timing routines (`MPI_Wtime()`, `MPI_Wtick()`, and potential successors).
 - Callbacks should not hold any locks that are placed around MPI calls in the main code.
 - Callbacks should be limited to read-only operations on MPI_T event handles.
 
@@ -21,6 +21,7 @@
 
 #### Open Questions
 - How to describe the datatype provided callback information, if there are no predefined/standardized events
+- How to decode such information, if MPI is not to be called from the callback?
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
 - Should event system be initialized with `MPI_T_init_thread()` directly or require some other explicit initialization?
 
