@@ -26,6 +26,8 @@
 - Should event system be initialized with `MPI_T_init_thread()` directly or require some other explicit initialization?
 
 #### Meeting Notes
+- [May 26, 2016 Meeting Notes](Notes-2016-05-26)
+- [May 12, 2016 Meeting Notes](Notes-2016-05-12)
 - [April 14, 2016 Meeting Notes](Notes-2016-04-14)
 - [March 24, 2016 Meeting Notes](Notes-2016-03-24) 
 - [March 1, 2016 Forum WG Meeting Notes](Notes-2016-03-01) 
