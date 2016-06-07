@@ -9,11 +9,12 @@
 - Callbacks should not make any MPI library calls with the exception of MPI timing routines (`MPI_Wtime()`, `MPI_Wtick()`, and potential successors).
 - Callbacks should not hold any locks that are placed around MPI calls in the main code.
 - Callbacks should be limited to read-only operations on MPI_T event handles.
+- Event information could be encoded as an array of datatypes.
 
 #### State of discussion
 - Callback info must enable unambiguous identification to which thread/process it belongs to
 - The callback information should contain pointer (void*) to tool-specific storage that was provided to MPI by the tool during event registration
-
+- Event subsystem is initialized with ``MPI_T_init_thread``
 - Support different event modes
   - Synchronous: The event-specific callback is triggered and the tool can consume the callback information directly.
   - Asynchronous: Event information is buffered and callback information may comprise more than one event (events need timestamps)
@@ -21,9 +22,9 @@
 
 #### Open Questions
 - How to describe the datatype provided callback information, if there are no predefined/standardized events
-- How to decode such information, if MPI is not to be called from the callback?
+  - Should we have something like ``basic`` information that can be queried on every event?
+    - Which information should be part of it?
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
-- Should event system be initialized with `MPI_T_init_thread()` directly or require some other explicit initialization?
 
 #### Meeting Notes
 - [May 26, 2016 Meeting Notes](Notes-2016-05-26)
