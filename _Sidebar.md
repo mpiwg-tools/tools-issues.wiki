@@ -1,6 +1,5 @@
 ##### Quick Access
 * [[Meetings]]
-* [[Action items]]
 
 ##### Active Topics
 
