@@ -10,6 +10,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [May 26, 2016](Notes-2016-05-26) Topics: MPI_T Events
 * [May 19, 2016](Notes-2016-05-19) Topics: PMIX debugger launch, MPIR
 * [May 12, 2016](Notes-2016-05-12) Topics: Face-to-face meeting preparation, MPI_T Events
 * [May 5, 2016](Notes-2016-05-05) Topics: MPIR 2, PMIX debugger launch
