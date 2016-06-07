@@ -27,6 +27,7 @@
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
 
 #### Meeting Notes
+- [June 7, 2016 Forum WG Meeting Notes](Notes-2016-06-07-1) 
 - [May 26, 2016 Meeting Notes](Notes-2016-05-26)
 - [May 12, 2016 Meeting Notes](Notes-2016-05-12)
 - [April 14, 2016 Meeting Notes](Notes-2016-04-14)
