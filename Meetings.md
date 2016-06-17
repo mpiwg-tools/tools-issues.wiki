@@ -2,7 +2,7 @@ Regular Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - June 16, 2016, 11am US Eastern time
+* Next meeting - June 23, 2016, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m0fb3e4a68162bff5874849e4700b806a)
 
@@ -10,6 +10,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [June 17, 2016](Notes-2016-06-17) Topics: MPIR process table and notes from Forum 
 * [June 7, 2016](Notes-2016-06-07-2) Topics: PMPI Successor
 * [June 7, 2016](Notes-2016-06-07-1) Topics: MPI_T Events
 * [June 6, 2016](Notes-2016-06-06) Topics: Debuggers
