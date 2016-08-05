@@ -11,6 +11,7 @@ Regular Weekly Meeting by Phone or Webex
 Past Meeting Notes
 ------------------
 * [August 4, 2016](Notes-2016-08-04) Topics: MPI_T Events
+* [July 21, 2016](Notes-2016-07-21) Topics: MPI_T Events
 * [June 30, 2016](Notes-2016-06-30) Topics: MPIR overview for new attendees, new ideas on MPIR approach
 * [June 17, 2016](Notes-2016-06-17) Topics: MPIR process table and notes from Forum 
 * [June 7, 2016](Notes-2016-06-07-2) Topics: PMPI Successor
