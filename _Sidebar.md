@@ -7,7 +7,7 @@
 * [[Process Acquisition Interface]]
 * [[MPI_T Events]]
 
-##### Active Issues
+##### Issues
 
-* [Forum #5: MPIR_being_debugged](https://github.com/mpi-forum/mpi-issues/issues/5)
-* [Tools #2: MPIR line numbers](https://github.com/mpiwg-tools/tools-issues/issues/2)
+* [Forum Tickets](https://github.com/mpi-forum/mpi-issues/issues/wg-tools)
+* [Tools Tickets](https://github.com/mpiwg-tools/tools-issues/issues)
