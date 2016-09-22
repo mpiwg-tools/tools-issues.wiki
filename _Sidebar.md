@@ -9,5 +9,5 @@
 
 ##### Issues
 
-* [Forum Tickets](https://github.com/mpi-forum/mpi-issues/issues/wg-tools)
+* [Forum Tickets](https://github.com/mpi-forum/mpi-issues/labels/wg-tools)
 * [Tools Tickets](https://github.com/mpiwg-tools/tools-issues/issues)
