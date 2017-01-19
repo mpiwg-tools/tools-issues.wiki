@@ -2,7 +2,7 @@ Regular Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - November 3, 2016, 11am US Eastern time
+* Next meeting - January 19, 2017, 11am US Eastern time
 
     [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m0fb3e4a68162bff5874849e4700b806a)
 
@@ -10,6 +10,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [January 5, 2017](Notes-2017-01-05) Topics: MPI_T Events
 * [December 6, 2016](Notes-2016-12-06) Topics: Forum Meeting MPI_T events
 * [December 5, 2016](Notes-2016-12-05) Topics: Forum Meeting MPIR2
 * [September 22, 2016](Notes-2016-09-22) Topics: PMIx vs MPIR
