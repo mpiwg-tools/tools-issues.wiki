@@ -2,14 +2,14 @@ Regular Weekly Meeting by Phone or Webex
 -------------------------------------------
 
 * Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* Next meeting - January 19, 2017, 11am US Eastern time
+* The general topic of the meeting alternates between _debugger_ and _performance_ topics.
+* Next meeting - February 02, 2017, 11am US Eastern time
 
-    [Click here to join the Webex meeting](https://cisco.webex.com/ciscosales/j.php?MTID=m0fb3e4a68162bff5874849e4700b806a)
-
-    Webex meeting password: toolstools
+    [Click here to get the meeting details](https://apps.fz-juelich.de/scalasca/mpiwg-tools-webex/)
 
 Past Meeting Notes
 ------------------
+* [January 19, 2017](Notes-2017-01-19) Topics: MPI_T Events
 * [January 12, 2017](Notes-2017-01-12) Topics: MPIR2
 * [January 5, 2017](Notes-2017-01-05) Topics: MPI_T Events
 * [December 6, 2016](Notes-2016-12-06) Topics: Forum Meeting MPI_T events
