@@ -1,0 +1,133 @@
+John DelSignore
+December, 2016
+
+As part of my December, 2016 vacation time, I tinkered with
+TotalView/PMIx, and this file contains my notes.
+
+======================================================================
+PMIx Sources
+======================================================================
+
+They are in github, here:
+
+  https://github.com/pmix/pmix-reference-server
+
+I cloned the repository:
+
+  cd ~/src/tools-external
+  git clone git@github.com:pmix/pmix-reference-server.git
+
+Note: After pulling to update the sources, I needed to perform all of
+the following steps, starting with running autogen.pl.
+
+======================================================================
+Building PMIx
+======================================================================
+
+Generated a configure script on my workstation lid, which is a CentOS
+7 x86_64 system (needed /bin in PATH early to get the right version of
+autoconf, because the default one in my path was too old):
+
+  cd ~/src/tools-external/pmix-reference-server
+  env PATH=/bin:$PATH \
+    ./autogen.pl
+
+If you are currently running a server, stop it:
+
+  env PATH=$HOME/src/tools-external/pmix-reference-server-export/bin:$PATH \
+    prun -terminate
+
+Build the server:
+
+  rm -rf \
+    ~/src/tools-external/pmix-reference-server-build \
+    ~/src/tools-external/pmix-reference-server-export
+  mkdir ~/src/tools-external/pmix-reference-server-build
+
+  cd ~/src/tools-external/pmix-reference-server-build
+  ../pmix-reference-server/configure \
+     --prefix /home/jdelsign/src/tools-external/pmix-reference-server-export \
+     --enable-orterun-prefix-by-default \
+     --with-devel-headers \
+     --enable-debug
+
+This configuration will ensure any daemons that are launched on other
+nodes can find their libs, get the pmix headers installed, and ensure
+you can get debug info on things when they break.  Note that I used
+"--with-devel-headers" because Ralph suggested it in an email.  But
+configure will probably say: "configure: WARNING: unrecognized
+options: --with-devel-headers", which doesn't hurt anything.  Ralph
+said he didn't realize it was unsupported, but I'm leaving it there in
+case it is supported someday and makes a difference.
+
+Compile and install:
+
+  cd ~/src/tools-external/pmix-reference-server-build
+  make all install
+
+======================================================================
+Smoke test the PMIx server
+======================================================================
+
+Start the server:
+
+  set path=( ~/src/tools-external/pmix-reference-server-export $path )
+  psrvr &
+
+Run a job:
+
+  prun date
+
+Shutdown the server:
+
+  prun -terminate
+
+======================================================================
+Debugger example
+======================================================================
+
+Build the examples:
+
+  cd ~/src/tools-external/pmix-reference-server/examples
+  env PATH=$HOME/src/tools-external/pmix-reference-server-export/bin:$PATH \
+    make
+
+Run the debugger example:
+
+  cd ~/src/tools-external/pmix-reference-server/examples
+  env PATH=$HOME/src/tools-external/pmix-reference-server-export/bin:$PATH \
+    psrvr &
+  env PMIX_SERVER_TMPDIR=`ls -d /tmp/ompi.*/dvm` ./debugger
+
+Under totalview:
+
+  tv -env PMIX_SERVER_TMPDIR=`ls -d /tmp/ompi.*/dvm` -args ./debugger
+
+As of 12/9/16, here's what it looks like:
+
+  lid:/amd/home/jdelsign/src/tools-external/pmix-reference-server/examples>env PMIX_SERVER_TMPDIR=`ls -d /tmp/ompi.*/dvm` ./debugger
+  [lid:17891] TOOL: SERVER CONNECTION COMPLETE
+  Tool ns 2701066243 rank 0: Running
+  Transferring pmix.qry.spawn
+  Transferring pmix.qry.debug
+  RETURNED 2 KEYS
+	  KEY pmix.qry.spawn DATA pmix.host,pmix.hostfile,pmix.addhost,pmix.addhostfile,pmix.prefix,pmix.wdir,pmix.mapper,pmix.ppr,pmix.mapby,pmix.rankby,pmix.bindto
+	  KEY pmix.qry.debug DATA pmix.dbg.init,pmix.dbg.job
+  lid:/amd/home/jdelsign/src/tools-external/pmix-reference-server/examples>
+
+
+======================================================================
+TotalView PMIx Regression Test
+======================================================================
+
+I added PMIx testing to the TotalView test rig:
+
+  cd debugger/src/tests/bld/<compiler>
+  mk tx_pmix
+
+  cd debugger/src/tests/cli/hello/<compiler>
+  mk tx_pmix_basic.tok
+
+======================================================================
+THE END (for now)
+======================================================================
