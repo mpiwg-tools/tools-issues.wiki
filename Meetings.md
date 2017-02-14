@@ -9,6 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [January 26, 2017](Notes-2017-01-26) Topics: MPIR2
 * [January 19, 2017](Notes-2017-01-19) Topics: MPI_T Events
 * [January 12, 2017](Notes-2017-01-12) Topics: MPIR2
 * [January 5, 2017](Notes-2017-01-05) Topics: MPI_T Events
