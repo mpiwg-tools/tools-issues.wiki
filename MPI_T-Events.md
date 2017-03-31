@@ -27,13 +27,13 @@
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
 
 #### Meeting Notes
-- [March 30, 2017](Notes-2017-03-30)
-- [March 16, 2017](Notes-2017-03-16)
-- [February 28, 2017](Notes-2017-02-28)
-- [January 19, 2017](Notes-2017-01-19)
-- [January 5, 2017](Notes-2017-01-05)
-- [December 6, 2016](Notes-2016-12-06)
-- [September 21, 2016](Notes-2016-09-21)
+- [March 30, 2017 Meeting Notes](Notes-2017-03-30)
+- [March 16, 2017 Meeting Notes](Notes-2017-03-16)
+- [February 28, 2017 Forum WG Meeting Notes](Notes-2017-02-28)
+- [January 19, 2017 Meeting Notes](Notes-2017-01-19)
+- [January 5, 2017 Meeting Notes](Notes-2017-01-05)
+- [December 6, 2016 Meeting Notes](Notes-2016-12-06)
+- [September 21, 2016 Meeting Notes](Notes-2016-09-21)
 - [Aug 4, 2016 Meeting Notes](Notes-2016-08-04) 
 - [July 21, 2016 Meeting Notes](Notes-2016-07-21) 
 - [June 7, 2016 Forum WG Meeting Notes](Notes-2016-06-07-1) 
