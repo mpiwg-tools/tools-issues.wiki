@@ -3,10 +3,10 @@
 - Should be thread safe
 
 #### Callback requirements (adopted from PERUSE for now)
-- When a callback is invoked, it is undefined if the MPI library is under a lock or not and the callback code should not make any assumptions about the lock state of the MPI library
+- When a callback is invoked, it is undefined whether the MPI library is under a lock or not and the callback code should not make any assumptions about the lock state of the MPI library
 - Callbacks should be prepared to be invoked from different threads when used with MPI implementations with independent progress engine using internal system threads
-- Callbacks should be signal safe as some MPI libraries use signals for their progress engine and the callback can be invoked from within a signal handler
-- Callbacks should not make any MPI library calls with the exception of MPI timing routines (`MPI_Wtime()`, `MPI_Wtick()`, and potential successors).
+- Callbacks should be signal safe as some MPI libraries use signals for their progress engine and the callback could be invoked from within a signal handler
+- Callbacks should not make any MPI library calls with the exception of MPI timing routines (`MPI_Wtime()`, `MPI_Wtick()`, and potential successors) and event data queries.
 - Callbacks should not hold any locks that are placed around MPI calls in the main code.
 - Callbacks should be limited to read-only operations on MPI_T event handles.
 - Event information could be encoded as an array of datatypes.
@@ -15,15 +15,14 @@
 - Callback info must enable unambiguous identification to which thread/process it belongs to
 - The callback information should contain pointer (void*) to tool-specific storage that was provided to MPI by the tool during event registration
 - Event subsystem is initialized with ``MPI_T_init_thread``
-- Support different event modes
-  - Synchronous: The event-specific callback is triggered and the tool can consume the callback information directly.
-  - Asynchronous: Event information is buffered and callback information may comprise more than one event (events need timestamps)
-    - use a ring-buffer? how to handle overflows?
+- Event subsystem is finalized with ``MPI_T_finalize``
+- Support buffered events
+  - Callback functions are triggered by the runtime system
+  - Event meta data may include a timestamp for a buffered event
+  - Tool queries `MPI_T_event_get_time` to either get the buffered timestamp or generate a new one on the fly
+  - Querying event time is transparent for tool
 
 #### Open Questions
-- How to describe the datatype provided callback information, if there are no predefined/standardized events
-  - Should we have something like ``basic`` information that can be queried on every event?
-    - Which information should be part of it?
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
 
 #### Meeting Notes
