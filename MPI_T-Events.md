@@ -41,6 +41,7 @@ void my_event_read_handler( MPI_T_event     event,
    int event_source;
    MPI_T_event_get_source( event, &event_source );
    // Identify event
+   int event_index;
    MPI_T_event_get_index_by_handle( event, &event_index );
    // dispatch handler
    switch (event_index) {
