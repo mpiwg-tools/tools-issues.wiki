@@ -49,7 +49,7 @@ void my_event_read_handler( MPI_T_event     event,
       case 42:
          int rank, tag;
          MPI_T_event_read( event, 0, &rank );
-         MPI_T_event_read( event, 0, &tag );
+         MPI_T_event_read( event, 1, &tag );
          MyTool_write_event_42( mydata, source, time, rank, tag ); 
          break;
       ...
