@@ -25,6 +25,39 @@
 #### Open Questions
 - Should we semantically connect events through the definition of stages? How would those stages be queried?
 
+#### Example code
+
+```c
+void my_event_read_handler( MPI_T_event     event,
+                            MPI_T_cb_safety cb_safety,
+                            void*           data) {
+
+   // cast user-data point back to its correct type
+   MyTool_data* tool_data = (MyTool_data*) data;
+   // Query time of event
+   MPI_Time mytime;
+   MPI_T_event_get_time(event, &mytime);
+   // Query source of event
+   int event_source;
+   MPI_T_event_get_source( event, &event_source );
+   // Identify event
+   MPI_T_event_get_index_by_handle( event, &event_index );
+   // dispatch handler
+   switch (event_index) {
+      ...
+      case 42:
+         int rank, tag;
+         MPI_T_event_read( event, 0, &rank );
+         MPI_T_event_read( event, 0, &tag );
+         MyTool_write_event_42( mydata, source, time, rank, tag ); 
+         break;
+      ...
+      default:
+         // handle unknown event
+   };
+}
+```
+
 #### Meeting Notes
 - [April 13, 2017 Meetings Notes](Notes-2017-04-13)
 - [March 30, 2017 Meeting Notes](Notes-2017-03-30)
