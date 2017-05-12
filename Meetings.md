@@ -9,6 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [May 11, 2017](Notes-2017-05-11) Topics: Clarifications on pending tickets
 * [April 13, 2017](Notes-2017-04-13) Topics: MPI_T Events, Unique IDs, MPI Timers
 * [March 30, 2017](Notes-2017-03-30) Topics: MPI_T Events
 * [March 16, 2017](Notes-2017-03-16) Topics: MPI_T Events
