@@ -9,6 +9,16 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [July 27, 2017](Notes-2017-07-27) Topics: Tools interaction with Sessions 
+* [July 17, 2017](Notes-2017-07-17) Topics: Tools issues for discussion
+* [June 14, 2017](Notes-2017-06-14) Topics: Clarifications on pending tickets  ([#8](https://github.com/mpiwg-tools/tools-issues/issues/8), [#9](https://github.com/mpiwg-tools/tools-issues/issues/9), [#10](https://github.com/mpiwg-tools/tools-issues/issues/10), [#11](https://github.com/mpiwg-tools/tools-issues/issues/11))
+* [May 11, 2017](Notes-2017-05-11) Topics: Clarifications on pending tickets
+* [April 13, 2017](Notes-2017-04-13) Topics: MPI_T Events, Unique IDs, MPI Timers
+* [March 30, 2017](Notes-2017-03-30) Topics: MPI_T Events
+* [March 16, 2017](Notes-2017-03-16) Topics: MPI_T Events
+* [February 28, 2017](Notes-2017-02-28) Topics: Forum Meeting MPI_T Events
+* [February 27, 2017](Notes-2017-02-27) Topics: Forum Meeting MPIR2
+* [January 26, 2017](Notes-2017-01-26) Topics: MPIR2
 * [January 19, 2017](Notes-2017-01-19) Topics: MPI_T Events
 * [January 12, 2017](Notes-2017-01-12) Topics: MPIR2
 * [January 5, 2017](Notes-2017-01-05) Topics: MPI_T Events
