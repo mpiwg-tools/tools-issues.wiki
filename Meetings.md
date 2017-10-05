@@ -9,6 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [October 5, 2017](Notes-2017-10-05) Topics: F2F Summary, PMPI2
 * [July 27, 2017](Notes-2017-07-27) Topics: Tools interaction with Sessions 
 * [July 17, 2017](Notes-2017-07-17) Topics: Tools issues for discussion
 * [June 14, 2017](Notes-2017-06-14) Topics: Clarifications on pending tickets  ([#8](https://github.com/mpiwg-tools/tools-issues/issues/8), [#9](https://github.com/mpiwg-tools/tools-issues/issues/9), [#10](https://github.com/mpiwg-tools/tools-issues/issues/10), [#11](https://github.com/mpiwg-tools/tools-issues/issues/11))
