@@ -27,5 +27,11 @@ A replacement interface should fulfill the following requirements
 
 ## State of discussion
 
-The current state of the discussion is kept in a [slide deck](attachments/pmpi_replacement_summary.pdf).
+The current state of the discussion is kept in a [slide deck](attachments/QMPI-2017-09.pdf)
 _Note: The slide deck is not designed to be read without further explanation._
+
+### Archive
+
+Older version of slide decks with discussion points are listed here:
+
+* [pmpi_replacement_summary.pdf](attachments/pmpi_replacement_summary.pdf).
