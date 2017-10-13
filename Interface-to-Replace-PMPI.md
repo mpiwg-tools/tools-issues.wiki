@@ -33,9 +33,9 @@ _Note: The slide deck is not designed to be read without further explanation._
 
 ### Current version
 
-* 2017-10-12: [PDF](attachments/QMPI-2017-10-12.pdf)|[PPTX](attachments/QMPI-2017-10-12.pptx)
+* 2017-10-12: [pdf](attachments/QMPI-2017-10-12.pdf) | [pptx](attachments/QMPI-2017-10-12.pptx)
 
 ### Archive
 
-* 2017-10-05: [PDF](attachments/QMPI-2017-09.pdf)|[PPTX](attachments/QMPI-2017-09.pptx)
+* 2017-10-05: [pdf](attachments/QMPI-2017-09.pdf) | [pptx](attachments/QMPI-2017-09.pptx)
 * [pmpi_replacement_summary.pdf](attachments/pmpi_replacement_summary.pdf).
