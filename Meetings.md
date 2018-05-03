@@ -9,6 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [May 3, 2018](Notes-2018-05-03) Topics: MPI_T events
 * [April 19, 2018](Notes-2018-04-19) Topics: MPI_T events
 * [April 12, 2018](Notes-2018-04-12) Topics: MPI_T events
 * [October 5, 2017](Notes-2017-10-05) Topics: F2F Summary, PMPI2
