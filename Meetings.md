@@ -9,6 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
+* [Nov 29, 2018](Notes-2018-11-29) Topics: UIDs, Events, Meetings Preparations
 * [Oct 04, 2018](Notes-2018-10-04) Topics: Face-to-face summary, MPI_T Events ToDo
 * [Sep 21, 2018](Notes-2018-09-21) Topics: UIDs, Events aftermath
 * [Sep 20, 2018](Notes-2018-09-20) Topics: MPI_T Events reading 
