@@ -9,7 +9,7 @@ Regular Weekly Meeting by Phone or Webex
 
 Past Meeting Notes
 ------------------
-* [Jan 10, 2018](Notes-2018-01-10) Topics: Events, UID, Virtual Meeting
+* [Jan 10, 2019](Notes-2019-01-10) Topics: Events, UID, Virtual Meeting
 * [Dec 20, 2018](Notes-2018-12-20) Topics: Face-to-face feedback
 * [Dec 13, 2018](Notes-2018-12-13) Topics: Face-to-face feedback
 * [Nov 29, 2018](Notes-2018-11-29) Topics: UIDs, Events, Meeting Preparations
