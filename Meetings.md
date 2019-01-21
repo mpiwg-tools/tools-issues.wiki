@@ -1,14 +1,13 @@
-Regular Weekly Meeting by Phone or Webex
--------------------------------------------
+# MPI Forum WG Tools - Meetings
+
+## Regular Weekly Meeting by Phone or Webex
 
 * Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
-* The general topic of the meeting alternates between _debugger_ and _performance_ topics.
-* Next meeting - February 02, 2017, 11am US Eastern time
 
     [Click here to get the meeting details](https://apps.fz-juelich.de/scalasca/mpiwg-tools-webex/)
 
-Past Meeting Notes
-------------------
+## Past Meeting Notes
+
 * [Jan 17, 2019](Notes-2019-01-17) Topics: Events
 * [Jan 10, 2019](Notes-2019-01-10) Topics: UIDs
 * [Dec 20, 2018](Notes-2018-12-20) Topics: Face-to-face feedback
