@@ -8,6 +8,7 @@
 
 ## Past Meeting Notes
 
+* [Jan 23, 2019](Notes-2019-01-23) Virtual Meeting: Events
 * [Jan 17, 2019](Notes-2019-01-17) Topics: Events
 * [Jan 10, 2019](Notes-2019-01-10) Topics: UIDs
 * [Dec 20, 2018](Notes-2018-12-20) Topics: Face-to-face feedback
