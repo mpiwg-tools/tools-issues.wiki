@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-* [Feb 07, 2019](Notes-2019-02-07) Tentative Topics: PRs of Events & UIDs
+* [Feb 07, 2019](Notes-2019-02-07) Tentative Topics: Events & UIDs
 
 ## Past Meeting Notes
 
