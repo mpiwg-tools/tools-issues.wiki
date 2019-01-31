@@ -8,10 +8,11 @@
 
 ## Next meeting
 
-* [Jan 31, 2019](Notes-2019-01-31) Tentative Topics: Events & UIDs
+* [Feb 07, 2019](Notes-2019-02-07) Tentative Topics: PRs of Events & UIDs
 
 ## Past Meeting Notes
 
+* [Jan 31, 2019](Notes-2019-01-31) Topics: Events & UIDs
 * [Jan 24, 2019](Notes-2019-01-24) Topics: Events
 * [Jan 23, 2019](Notes-2019-01-23) Virtual Meeting: Events
 * [Jan 17, 2019](Notes-2019-01-17) Topics: Events
