@@ -11,7 +11,8 @@
 * [Feb 07, 2019](Notes-2019-02-07) Tentative Topics: Events & UIDs
 
 ## Past Meeting Notes
-
+* [March 24, 2019](Notes-2019-03-24) Topics: Debugger interfaces
+* [Feb 28, 2019](Notes-2019-02-28) Topics: Debugger interfaces
 * [Jan 31, 2019](Notes-2019-01-31) Topics: Events & UIDs
 * [Jan 24, 2019](Notes-2019-01-24) Topics: Events
 * [Jan 23, 2019](Notes-2019-01-23) Virtual Meeting: Events
