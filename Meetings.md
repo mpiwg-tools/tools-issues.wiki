@@ -4,7 +4,9 @@
 
 * Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
 
-    [Click here to get the meeting details](https://apps.fz-juelich.de/scalasca/mpiwg-tools-webex/)
+    [Click here to get the meeting details](https://github.com/mpiwg-tools/mpi-standard/wiki)
+
+    **Note:** The WebEx information moved to the non-public page above. Contact contact ([@kathrynmohror](https://github.com/kathrynmohror)) or Marc-André Hermanns ([@mahermanns](https://github.com/mahermanns)) to gain access.
 
 ## Next meeting
 
