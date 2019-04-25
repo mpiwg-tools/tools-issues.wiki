@@ -6,13 +6,14 @@
 
     [Click here to get the meeting details](https://github.com/mpiwg-tools/mpi-standard/wiki)
 
-    **Note:** The WebEx information moved to the non-public page above. Contact contact ([@kathrynmohror](https://github.com/kathrynmohror)) or Marc-André Hermanns ([@mahermanns](https://github.com/mahermanns)) to gain access.
+    **Note:** The WebEx information moved to the non-public page above. Contact ([@kathrynmohror](https://github.com/kathrynmohror)) or Marc-André Hermanns ([@mahermanns](https://github.com/mahermanns)) to gain access.
 
 ## Next meeting
 
-* [Feb 07, 2019](Notes-2019-02-07) Tentative Topics: Events & UIDs
+* [May 2, 2019](Notes-2019-05-02) Tentative Topics: [Events](mpi-forum/mpi-issues/issues/79), [Info before init](mpi-forum/mpi-issues/issues/115)
 
 ## Past Meeting Notes
+* [April 25, 2019](Notes-2019-04-25) Topics: Info before init & Events
 * [March 24, 2019](Notes-2019-03-24) Topics: Debugger interfaces
 * [Feb 28, 2019](Notes-2019-02-28) Topics: Debugger interfaces
 * [Jan 31, 2019](Notes-2019-01-31) Topics: Events & UIDs
