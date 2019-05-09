@@ -10,9 +10,10 @@
 
 ## Next meeting
 
-* [May 2, 2019](Notes-2019-05-02) Tentative Topics: [Events](mpi-forum/mpi-issues/issues/79), [Info before init](mpi-forum/mpi-issues/issues/115)
+* [May 16, 2019](Notes-2019-05-02)
 
 ## Past Meeting Notes
+* [May 9, 2019](Notes-2019-05-09) Topics: Info before init
 * [April 25, 2019](Notes-2019-04-25) Topics: Info before init & Events
 * [March 24, 2019](Notes-2019-03-24) Topics: Debugger interfaces
 * [Feb 28, 2019](Notes-2019-02-28) Topics: Debugger interfaces
