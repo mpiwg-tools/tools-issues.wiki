@@ -10,9 +10,11 @@
 
 ## Next meeting
 
-* [May 16, 2019](Notes-2019-05-02)
+* [Jul 04, 2019](Notes-2019-07-04)
 
 ## Past Meeting Notes
+* [Jun 27, 2019](Notes-2019-06-27) Topics: BigCount proposal
+* [Jun 06, 2019](Notes-2019-06-06) Topics: QMPI
 * [May 9, 2019](Notes-2019-05-09) Topics: Info before init
 * [April 25, 2019](Notes-2019-04-25) Topics: Info before init & Events
 * [March 24, 2019](Notes-2019-03-24) Topics: Debugger interfaces
