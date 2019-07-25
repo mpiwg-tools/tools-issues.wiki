@@ -10,9 +10,10 @@
 
 ## Next meeting
 
-* [Jul 04, 2019](Notes-2019-07-04)
+* [Jul 25, 2019](Notes-2019-07-25) Topics: QMPI
 
 ## Past Meeting Notes
+* [Jul 18, 2019](Notes-2019-07-18) Topics: QMPI
 * [Jun 27, 2019](Notes-2019-06-27) Topics: BigCount proposal
 * [Jun 06, 2019](Notes-2019-06-06) Topics: QMPI
 * [May 9, 2019](Notes-2019-05-09) Topics: Info before init
