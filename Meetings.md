@@ -10,9 +10,10 @@
 
 ## Next meeting
 
-* [Aug 08, 2019](Notes-2019-08-08) Topics: QMPI
+* [Sep 19, 2019](Notes-2019-09-19) Topics: Events, UIDs, QMPI
 
 ## Past Meeting Notes
+* [Aug 08, 2019](Notes-2019-08-08) Topics: QMPI
 * [Aug 01, 2019](Notes-2019-08-01) Topics: Info before init, MPI_T Events, MPI_T UIDs
 * ~Jul 25, 2019 Topics: QMPI~
 * [Jul 18, 2019](Notes-2019-07-18) Topics: QMPI
