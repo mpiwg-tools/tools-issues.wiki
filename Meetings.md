@@ -14,6 +14,9 @@
 
 ## Past Meeting Notes
 
+* [Oct 24, 2019](Notes-2019-10-10) Topics: QMPI
+* [Oct 17, 2019](Notes-2019-10-10) Topics: Support for Fortran Buffer Descriptors
+* [Oct 10, 2019](Notes-2019-10-10) Topics: QMPI
 * [Sep 19, 2019](Notes-2019-09-19) Topics: Events, UIDs, QMPI
 * [Aug 08, 2019](Notes-2019-08-08) Topics: QMPI
 * [Aug 01, 2019](Notes-2019-08-01) Topics: Info before init, MPI_T Events, MPI_T UIDs
