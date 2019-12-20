@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-* [Oct 31, 2019](Notes-2019-10-31) Tentative Topics: QMPI, UIDs
+* [Jan 9, 2020](Notes-2020-01-09) Tentative Topics: Kickstart topics for 2020
 
 ## Past Meeting Notes
 
+* [Dec 19, 2019](Notes-2019-10-24) Topics: Summary of ABQ meeting
 * [Oct 24, 2019](Notes-2019-10-24) Topics: QMPI
 * [Oct 17, 2019](Notes-2019-10-17) Topics: Support for Fortran Buffer Descriptors
 * [Oct 10, 2019](Notes-2019-10-10) Topics: QMPI
