@@ -14,7 +14,7 @@
 
 ## Past Meeting Notes
 
-* [Dec 19, 2019](Notes-2019-10-24) Topics: Summary of ABQ meeting
+* [Dec 19, 2019](Notes-2019-12-19) Topics: Summary of ABQ meeting
 * [Oct 24, 2019](Notes-2019-10-24) Topics: QMPI
 * [Oct 17, 2019](Notes-2019-10-17) Topics: Support for Fortran Buffer Descriptors
 * [Oct 10, 2019](Notes-2019-10-10) Topics: QMPI
