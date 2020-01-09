@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-* [Jan 9, 2020](Notes-2020-01-09) Tentative Topics: Kickstart topics for 2020
+* [Jan 16, 2020](Notes-2020-01-16) Tentative Topics: tbd.
 
 ## Past Meeting Notes
 
+* [Jan 9, 2020](Notes-2020-01-09) Topics: Overview of topics for 2020
 * [Dec 19, 2019](Notes-2019-12-19) Topics: Summary of ABQ meeting
 * [Oct 24, 2019](Notes-2019-10-24) Topics: QMPI
 * [Oct 17, 2019](Notes-2019-10-17) Topics: Support for Fortran Buffer Descriptors
