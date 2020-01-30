@@ -6,7 +6,7 @@
 
     [Click here to get the meeting details](https://github.com/mpiwg-tools/mpi-standard/wiki)
 
-    **Note:** The WebEx information moved to the non-public page above. Marc-André Hermanns ([@mahermanns](https://github.com/mahermanns)) to gain access.
+    **Note:** The WebEx information moved to the non-public page above. Contact Marc-André Hermanns ([@mahermanns](https://github.com/mahermanns)) to gain access.
 
 ## Next meeting
 
