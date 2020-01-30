@@ -10,10 +10,10 @@
 
 ## Next meeting
 
-* [Jan 16, 2020](Notes-2020-01-16) Tentative Topics: tbd.
 
 ## Past Meeting Notes
 
+* [Jan 30, 2020](Notes-2020-01-30) Topics: Preparations for Portland Meeting
 * [Jan 9, 2020](Notes-2020-01-09) Topics: Overview of topics for 2020
 * [Dec 19, 2019](Notes-2019-12-19) Topics: Summary of ABQ meeting
 * [Oct 24, 2019](Notes-2019-10-24) Topics: QMPI
