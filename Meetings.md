@@ -14,6 +14,9 @@ tba.
 
 ## Past Meeting Notes
 
+* [Mar 23, 2020](Notes-2020-04-23) Topics: Handle Introspection
+* [Apr 16, 2020](Notes-2020-04-16) Topics: Handle Introspection
+* [Mar 26, 2020](Notes-2020-03-26) Topics: Handle Introspection
 * [Mar 19, 2020](Notes-2020-03-19) Topics: Handle Introspection
 * [Jan 30, 2020](Notes-2020-01-30) Topics: Preparations for Portland Meeting
 * [Jan 9, 2020](Notes-2020-01-09) Topics: Overview of topics for 2020
