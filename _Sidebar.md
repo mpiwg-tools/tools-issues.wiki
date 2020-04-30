@@ -5,6 +5,7 @@
 * [[Interface to Replace PMPI]]
 * [[Process Acquisition Interface]]
 * [[MPI_T Events]]
+* [[Handle Debugging]]
 
 ##### Working-group Issues
 * [Internal](https://github.com/mpiwg-tools/tools-issues/issues)
