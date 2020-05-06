@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-tba.
+* [May 07, 2020](Notes-2020-05-07) Topics: Handle Introspection
 
 ## Past Meeting Notes
 
+* [Apr 30, 2020](Notes-2020-04-30) Topics: Handle Introspection
 * [Apr 23, 2020](Notes-2020-04-23) Topics: Handle Introspection
 * [Apr 16, 2020](Notes-2020-04-16) Topics: Handle Introspection
 * [Mar 26, 2020](Notes-2020-03-26) Topics: Handle Introspection
