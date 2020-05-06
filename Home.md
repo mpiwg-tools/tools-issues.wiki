@@ -12,5 +12,5 @@ To sign up for the working group email list, please vist  [http://lists.mpi-foru
 
 * __Meetings__
 
-We have bi-weekly meetings using Webex. Go to our [meetings page](Meetings) for more information.
+We have weekly meetings using Webex. Go to our [meetings page](Meetings) for more information.
 
