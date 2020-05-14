@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-* [May 14, 2020](Notes-2020-05-14) Topics: Handle Introspection
+* [May 21, 2020](Notes-2020-05-14) Topics: tba.
 
 ## Past Meeting Notes
 
+* [May 14, 2020](Notes-2020-05-14) Topics: Handle Introspection
 * [May 07, 2020](Notes-2020-05-07) Topics: [F-issue #160: MPI_T Object Binding Clarification](https://github.com/mpi-forum/mpi-issues/issues/160)
 * [Apr 30, 2020](Notes-2020-04-30) Topics: Handle Introspection
 * [Apr 23, 2020](Notes-2020-04-23) Topics: Handle Introspection
