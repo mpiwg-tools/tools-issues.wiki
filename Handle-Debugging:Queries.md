@@ -1,3 +1,8 @@
+## General Question:
+* should the query input be the MPI opaque handle value or a pointer to a opaque handle?
+  * Is taddr_t big enought to hold an opaque handle?
+
+
 ## Communicator queries
 Query a specific MPI_Comm handle and, if found and valid, return a
    handle that can subsequently be queried for a variety of
@@ -18,16 +23,24 @@ int mpidbg_comm_handle_free(struct mpidbg_comm_handle_t *handle);
 ```
 Query a handle returned by mpidbg_comm_query() and, if found and
    valid, return basic information about the original communicator.
+   All arrays returned in OUT variables are allocated by this
+   function, but are the responsibility of the caller to be freed.
 ```C
+struct mpidbg_keyvalue_pair_t {
+    /* String key name */
+    char *key_name;
+    /* String value */
+    char *value;
+};
 int mpidbg_comm_query_basic(
                       struct mpidbg_comm_handle_t *handle,
-                      char comm_name[MPIDBG_MAX_OBJECT_NAME],
+                      char **comm_name,
                       enum mpidbg_comm_info_bitmap_t *comm_bitflags,
                       int *comm_rank,
                       int *comm_size,
                       int *comm_fortran_handle,
                       mqs_taddr_t *comm_cxx_handle,
-                      struct mpidbg_keyvalue_pair_t ***comm_extra_info);
+                      struct mpidbg_keyvalue_pair_t **comm_extra_info);
 ```
 Query a handle returned by mpidbg_comm_query() and, if found and
    valid, return information about the MPI processes in this
@@ -86,6 +99,20 @@ int mpidbg_comm_query_derived(struct mpidbg_comm_handle_t *handle,
 ```
 
 ## Request queries
+
+```C
+typedef ompi_request_.._t * MPI_Request;
+typedef int MPI_Request;
+
+MPI_Request request;
+MPI_Irecv(..., &request);
+
+int MPI_Irecv(void *buf, int count, MPI_Datatype datatype, int source,
+              int tag, MPI_Comm comm, MPI_Request *request);
+```
+
+
+
 These functions are analogous to the mpidbg_comm_* functions, but
    for MPI_Request. 
 ```C
@@ -151,4 +178,5 @@ Free a handle returned by the mpidbg_win_query() function.
 ```C
 int mpidbg_win_handle_free(struct mpidbg_win_handle_t *handle);
 ```
+## Group queries
 
