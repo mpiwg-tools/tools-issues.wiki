@@ -87,6 +87,13 @@ int mpidbg_comm_query_requests(struct mpidbg_comm_handle_t *handle,
                                int *comm_num_requests,
                                mqs_taddr_t **comm_pending_requests);
 ```
+alternative:
+```C
+int mpidbg_comm_query_requests(struct mpidbg_comm_handle_t *handle,
+                               int *comm_num_requests,
+                               struct mpidbg_request_handle_t **comm_pending_requests);
+```
+
 Query a handle returned by mpidbg_comm_query() and, if found and
    valid, return arrays of MPI_File and MPI_Win handles that were
    derived from this communicator.
