@@ -99,7 +99,7 @@ typedef struct mpid_address_t {
 typedef uint64_t mpid_thread_id_t;
 typedef struct _mpid_aspace_cont mpid_address_space_context_t;
 typedef struct _mpid_thread_cont mpid_thread_context_t;
-```C
+```
 
 ### struct to hold the sizes of all base types
 ```C
@@ -110,5 +110,5 @@ typedef struct mpid_device_type_sizes_t {
   uint8_t sizeof_long;
   uint8_t sizeof_long_long;
   uint8_t sizeof_pointer;
-} ompd_device_type_sizes_t;
+} mpid_device_type_sizes_t;
 ```
