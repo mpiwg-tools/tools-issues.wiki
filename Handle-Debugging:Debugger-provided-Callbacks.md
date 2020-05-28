@@ -41,7 +41,7 @@ typedef mpid_rc_t
 ```
 ### symbol address
 ```C
-typedef ompd_rc_t (*mpid_callback_symbol_addr_fn_t) (
+typedef mpid_rc_t (*mpid_callback_symbol_addr_fn_t) (
   mpid_address_space_context_t *address_space_context,
   mpid_thread_context_t *thread_context, // ?
   const char *symbol_name,
@@ -64,11 +64,11 @@ typedef mpid_rc_t (*mpid_callback_memory_read_fn_t) (
 
 ### Write
 ```C
-typedef ompd_rc_t (*ompd_callback_memory_write_fn_t) (
-  ompd_address_space_context_t *address_space_context,
-  ompd_thread_context_t *thread_context,
-  const ompd_address_t *addr,
-  ompd_size_t nbytes,
+typedef mpid_rc_t (*mpid_callback_memory_write_fn_t) (
+  mpid_address_space_context_t *address_space_context,
+  mpid_thread_context_t *thread_context,
+  const mpid_address_t *addr,
+  mpid_size_t nbytes,
   const void *buffer
 );
 ```
