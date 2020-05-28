@@ -99,18 +99,20 @@ int mpidbg_comm_query_derived(struct mpidbg_comm_handle_t *handle,
 ```
 
 ## Request queries
-
+What to solve:
 ```C
 typedef ompi_request_.._t * MPI_Request;
 typedef int MPI_Request;
+int MPI_Irecv(void *buf, int count, MPI_Datatype datatype, int source,
+              int tag, MPI_Comm comm, MPI_Request *request);
+
 
 MPI_Request request;
 MPI_Irecv(..., &request);
-
-int MPI_Irecv(void *buf, int count, MPI_Datatype datatype, int source,
-              int tag, MPI_Comm comm, MPI_Request *request);
+...
+MPI_Wait(&request);
 ```
-
+Use case: stopped at `MPI_Wait`, what is `request`?
 
 
 These functions are analogous to the mpidbg_comm_* functions, but
