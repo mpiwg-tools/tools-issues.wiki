@@ -5,3 +5,6 @@ Based on https://github.com/jsquyres/ompi/blob/topic/mpiforum-tools-wg-handle-in
 - [[Queries|Handle Debugging:Queries]]
 
 - Identify internal MPI threads?
+
+- [[Use cases|Handle Debugging:Use cases]]
+
