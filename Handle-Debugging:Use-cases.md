@@ -18,8 +18,16 @@ MPI_Wait(&request);
 > Assume execution is stopped in `MPI_Wait`: What is the request?
 
 * Provide information about the kind of communication -> query basic information
+  * Active / inactive? -> which stage?
+  * Partitioned communication requests?
+  * Generalized requests?
+  * MPI_RGET_ACCUMULATE / MPI_RGET / MPI_RPUT?
 * Where was it started? -> codeptr?
+  * Persistent: where created, where started?
 * Who is communication partner? -> rank, communicator
+  * neighborhood collective?
+  * files
+
 
 ## Buffer usage / datatypes
 
@@ -34,4 +42,17 @@ MPI_Isend(buf, count, type, ...);
 > What is the content of `buf`?
 
 * Basically allow a typecase like: (type[count])buf
+  * type-map: {MPI_INT: 0, MPI_FLOAT: 8, ...}
+  * MPI basic type -> base language type (int/float + size)
+  * nested type definition:
+    type = { type1: 0, type2*20: 100, type3: 200 }
+    type1 = MPI_INT
+    type2 = { , , }
+  * MPI_Type_get_envelope : length of the info arrays, kind of type
+  * MPI_Type_get_contents : info arrays
+
 * Provide access to the MPI view on data
+
+
+
+## Provide MQD functionality
