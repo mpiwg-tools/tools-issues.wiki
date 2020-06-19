@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-* [May 21, 2020](Notes-2020-05-14) Topics: tba.
+* [Jul 03, 2020](Notes-2020-07-03) Topics: tba.
 
 ## Past Meeting Notes
 
+* [Jun 18, 2020](Notes-2020-06-18) Topics: QMPI (Static library support & Dynamic Non-uniform Tool Stacks)
 * [May 14, 2020](Notes-2020-05-14) Topics: Handle Introspection
 * [May 07, 2020](Notes-2020-05-07) Topics: [F-issue #160: MPI_T Object Binding Clarification](https://github.com/mpi-forum/mpi-issues/issues/160)
 * [Apr 30, 2020](Notes-2020-04-30) Topics: Handle Introspection
