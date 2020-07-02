@@ -10,7 +10,7 @@
 
 ## Next meeting
 
-* [Jul 03, 2020](Notes-2020-07-03) Topics: tba.
+* [Jul 02, 2020](Notes-2020-07-03) Topics: tba.
 
 ## Past Meeting Notes
 
