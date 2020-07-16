@@ -157,6 +157,42 @@ int mpidbg_type_query(mqs_process *process,
                       mqs_taddr_t type,
                       struct mpidbg_type_handle_t **handle);
 ```
+Basic query function:
+```C
+int mpidbg_type_query_basic(
+                      struct mpidbg_type_handle_t *handle,
+                      char **type_name,                         // or: use enum for all predefined types
+                      enum mpidbg_type_info_bitmap_t *type_bitflags,
+                      int64 *type_size,
+                      int64 *type_extent,                       // or in a separate query
+                      int64 *type_real_extent,                  // or in a separate query
+                      int64 *type_fortran_handle,
+                      mqs_taddr_t *type_cxx_handle,
+?                      struct mpidbg_keyvalue_pair_t **comm_extra_info);
+```
+Envelope functions:
+```C
+int mpidbg_type_query_envelope(
+                      struct mpidbg_type_handle_t *handle,
+                      int64 *num_integers,
+                      int64 *num_addresses,
+                      int64 *num_datatypes);
+```
+```C
+int mpidbg_type_query_combiner(
+                      struct mpidbg_type_handle_t *handle,
+                      int64 max_integers,
+                      int64 max_addresses,
+                      int64 max_datatypes,
+                      int64 array_of_integers[],
+                      int64 array_of_addresses[],
+                      struct mpidbg_type_handle_t array_of_types[]);
+```
+
+
+
+
+
 Free a handle returned by the mpidbg_type_query() function.
 ```C
 int mpidbg_type_handle_free(struct mpidbg_type_handle_t *handle);
