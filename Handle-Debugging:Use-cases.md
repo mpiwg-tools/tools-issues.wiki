@@ -54,5 +54,11 @@ MPI_Isend(buf, count, type, ...);
 * Provide access to the MPI view on data
 
 
+## Communicator
+* Which process is the receiver of a message?
+* Group processes by communicator:
+  * Allow setting breakpoints for processes of a communicator
+  * Use communicator information in watchpoints?
+
 
 ## Provide MQD functionality
