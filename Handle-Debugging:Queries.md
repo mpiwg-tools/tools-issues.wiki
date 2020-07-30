@@ -204,10 +204,18 @@ int mpidbg_type_query(mqs_process *process,
 
 Function to query the list of predefined data types
 ```C
-struct mpidbg_name_map_t mpidbg_type_name_map[MPIDBG_COMM_MAX + 1];
 int mpidbg_type_query_predefined_map(mqs_process *process,
                                     struct mpidbg_name_map_t **mpidbg_type_name_map,
                                     int *num_elements);
+
+struct mpidbg_name_map_t {
+    /* Name of the handle */
+    char *map_name;
+
+    /* Handle that the name corresponds to.  Will be 0/NULL if there
+       is no corresponding back-end object. */
+    mqs_taddr_t map_handle;
+};
 ```
 
 Basic query function:
@@ -220,6 +228,7 @@ int mpidbg_type_query_basic(
                       int64 *type_extent,                       // or in a separate query
                       int64 *type_real_extent,                  // or in a separate query
                       int64 *type_fortran_handle,
+                      mqs_taddr_t *type_c_handle,
                       mqs_taddr_t *type_cxx_handle,
 ?                      struct mpidbg_keyvalue_pair_t **comm_extra_info);
 ```
@@ -239,7 +248,8 @@ int mpidbg_type_query_combiner(
                       int64 max_datatypes,
                       int64 array_of_integers[],
                       int64 array_of_addresses[],
-                      struct mpidbg_type_handle_t array_of_types[]);
+                      mqs_taddr_t array_of_type_mpi_handle[], // used to lookup predefined types in the map
+                      struct mpidbg_type_handle_t array_of_type_dbg_handle[] // used for further exploration);
 ```
 
 
