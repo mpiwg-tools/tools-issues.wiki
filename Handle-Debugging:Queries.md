@@ -42,6 +42,50 @@ int mpidbg_comm_query_basic(
                       mqs_taddr_t *comm_cxx_handle,
                       struct mpidbg_keyvalue_pair_t **comm_extra_info);
 ```
+With:
+```C
+enum mpidbg_comm_info_bitmap_t {
+    /* Predefined communicator if set (user-defined if not set) */
+    MPIDBG_COMM_INFO_PREDEFINED =      0x001,
+    /* Whether this communicator is a cartesian communicator or not
+       (mutually exclusive with _GRAPH and _INTERCOMM) */
+    MPIDBG_COMM_INFO_CARTESIAN =       0x002,
+    /* Whether this communicator is a graph communicator or not
+       (mutually exclusive with _CARTESIAN and _INTERCOMM) */
+    MPIDBG_COMM_INFO_GRAPH =           0x004,
+    /* If a cartesian or graph communicator, whether the processes in
+       this communicator were re-ordered when the topology was
+       assigned. */
+    MPIDBG_COMM_INFO_TOPO_REORDERED =  0x008,
+
+    /* Whether this is an intercommunicator or not (this communicator
+       is an intracommunicator if this flag is not yet). */
+    MPIDBG_COMM_INFO_INTERCOMM =       0x010,
+
+    /* This communicator has been marked for freeing by the user
+       application if set */
+    MPIDBG_COMM_INFO_FREED_HANDLE =    0x020,
+    /* This communicator has actually been freed by the MPI
+       implementation if set */
+    MPIDBG_COMM_INFO_FREED_OBJECT =    0x040,
+    /* The queried communicator is MPI_COMM_NULL */
+    MPIDBG_COMM_INFO_COMM_NULL =       0x080,
+
+    /* The queried communicator is a C handle */
+    MPIDBG_COMM_INFO_HANDLE_C =        0x100,
+    /* The queried communicator is a C++ handle */
+    MPIDBG_COMM_INFO_HANDLE_CXX =      0x200,
+    /* The queried communicator is a F77/F90 integer handle */
+    MPIDBG_COMM_INFO_HANDLE_FINT =     0x400,
+
+    /* The queried communicator has a distributed graph topology attached to it */
+    MPIDBG_COMM_INFO_DIST_GRAPH =      0x00000400,
+    /* Sentinel max value */
+    MPIDBG_COMM_INFO_MAX
+};
+```
+
+
 Query a handle returned by mpidbg_comm_query() and, if found and
    valid, return information about the MPI processes in this
    communicator.
