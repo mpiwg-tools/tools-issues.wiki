@@ -201,6 +201,15 @@ int mpidbg_type_query(mqs_process *process,
                       mqs_taddr_t type,
                       struct mpidbg_type_handle_t **handle);
 ```
+
+Function to query the list of predefined data types
+```C
+struct mpidbg_name_map_t mpidbg_type_name_map[MPIDBG_COMM_MAX + 1];
+int mpidbg_type_query_predefined_map(mqs_process *process,
+                                    struct mpidbg_name_map_t **mpidbg_type_name_map,
+                                    int *num_elements);
+```
+
 Basic query function:
 ```C
 int mpidbg_type_query_basic(
