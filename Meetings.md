@@ -10,6 +10,7 @@
 
 ## Next meeting
 
+* [Sep 03, 2020](Notes-2020-09-03) Topics: QMPI
 * [Jul 16, 2020](Notes-2020-07-16) Topics: tba.
 
 ## Past Meeting Notes
