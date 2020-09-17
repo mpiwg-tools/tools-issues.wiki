@@ -10,11 +10,11 @@
 
 ## Next meeting
 
-* [Sep 03, 2020](Notes-2020-09-03) Topics: QMPI
 * [Jul 16, 2020](Notes-2020-07-16) Topics: tba.
 
 ## Past Meeting Notes
 
+* [Sep 03, 2020](Notes-2020-09-03) Topics: QMPI
 * [Jul 09, 2020](Notes-2020-07-09) Topics: [F-issue #160: MPI_T Object Binding Clarification](https://github.com/mpi-forum/mpi-issues/issues/160)
 * [Jul 02, 2020](Notes-2020-07-03) Topics: [F-issue #160: MPI_T Object Binding Clarification](https://github.com/mpi-forum/mpi-issues/issues/160), QMPI 
 * [Jun 18, 2020](Notes-2020-06-18) Topics: QMPI (Static library support & Dynamic Non-uniform Tool Stacks)
