@@ -10,10 +10,11 @@
 
 ## Next meeting
 
-* [Oct 08, 2020](Notes-2020-10-08) Topics: tba.
 
 ## Past Meeting Notes
 
+* [Oct 29, 2020](Notes-2020-10-29) Topics: QMPI
+* [Oct 08, 2020](Notes-2020-10-08) Topics: QMPI
 * [Oct 01, 2020](Notes-2020-10-01) Topics: QMPI
 * [Sep 03, 2020](Notes-2020-09-03) Topics: QMPI
 * [Jul 09, 2020](Notes-2020-07-09) Topics: [F-issue #160: MPI_T Object Binding Clarification](https://github.com/mpi-forum/mpi-issues/issues/160)
