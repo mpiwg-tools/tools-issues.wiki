@@ -13,6 +13,7 @@
 
 ## Past Meeting Notes
 
+* [Nov 05, 2020](Notes-2020-11-05) Topics: QMPI
 * [Oct 29, 2020](Notes-2020-10-29) Topics: QMPI
 * [Oct 08, 2020](Notes-2020-10-08) Topics: QMPI
 * [Oct 01, 2020](Notes-2020-10-01) Topics: QMPI
