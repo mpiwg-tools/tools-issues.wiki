@@ -13,7 +13,8 @@
 
 ## Past Meeting Notes
 
-* [Jan 07, 2021](Notes-2021-01-07) Topics: Feedback from Forum Meeting & `MPI_Pcontrol` in the context of QMPI
+* [Jan 14, 2021](Notes-2021-01-14) Topics: `MPI_Pcontrol` in the context of QMPI
+* [Jan 07, 2021](Notes-2021-01-07) Topics: `MPI_Pcontrol` in the context of QMPI
 * [Dec 17, 2020](Notes-2020-12-17) Topics: Feedback from Forum Meeting & `MPI_Pcontrol` in the context of QMPI
 * [Nov 05, 2020](Notes-2020-11-05) Topics: QMPI
 * [Oct 29, 2020](Notes-2020-10-29) Topics: QMPI
