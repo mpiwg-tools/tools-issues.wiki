@@ -60,5 +60,8 @@ MPI_Isend(buf, count, type, ...);
   * Allow setting breakpoints for processes of a communicator
   * Use communicator information in watchpoints / conditional breakpoints?
 
+## MPI 4.0: Sessions
+* Identify the session some MPI stuff belongs to.
+
 
 ## Provide MQD functionality
