@@ -59,6 +59,7 @@ MPI_Isend(buf, count, type, ...);
 * Group processes by communicator:
   * Allow setting breakpoints for processes of a communicator
   * Use communicator information in watchpoints / conditional breakpoints?
+* MPI Process is not necessarily a OS process - might be OS thread
 
 ## MPI 4.0: Sessions
 * Identify the session some MPI stuff belongs to.
