@@ -160,10 +160,12 @@ int MPI_Irecv(void *buf, int count, MPI_Datatype datatype, int source,
               int tag, MPI_Comm comm, MPI_Request *request);
 
 
-MPI_Request request;
-MPI_Irecv(..., &request);
+MPI_Request requests[2];
+MPI_Irecv(..., requests);
+MPI_File_iread(..., requests+1);
+
 ...
-MPI_Wait(&request);
+MPI_Waitall(2, requests);
 ```
 Use case: stopped at `MPI_Wait`, what is `request`?
 
@@ -175,6 +177,45 @@ int mpidbg_request_query(mqs_process *process,
                          mqs_taddr_t request,
                          struct mpidbg_request_handle_t **handle);
 ```
+Basic query function:
+```C
+mpidbg_request_query_basic(struct mpidbg_request_handle_t *handle,
+                           enum mpidbg_request_info_bitmap_t *request_bitflags,
+ --- TODO: More general information? codeptr?
+                           
+);
+```
+
+with:
+```C
+enum mpidbg_request_info_bitmap_t {
+//
+  MPIDBG_REQUEST_INFO_INITIALIZED = 0x1,
+  MPIDBG_REQUEST_INFO_ACTIVE = 0x2,
+  MPIDBG_REQUEST_INFO_COMPLETED = 0x4,
+
+  MPIDBG_REQUEST_INFO_NULL,
+// p2p communication
+  MPIDBG_REQUEST_INFO_IRECV,
+  MPIDBG_REQUEST_INFO_ISEND, ...
+
+// collective communication
+  MPIDBG_REQUEST_INFO_IBARRIER, ...
+ 
+// I/O
+  MPIDBG_REQUEST_INFO_FILE_IREAD, ...
+ 
+// RMA
+  MPIDBG_REQUEST_INFO_RPUT, ...
+ 
+// Communicator creation
+  MPIDBG_REQUEST_INFO_COMM_IDUP, ...
+ 
+// Generalized requests
+  MPIDBG_REQUEST_INFO_GREQUEST_START, ...
+};
+```
+
 Free a handle returned by the mpidbg_request_query() function.
 ```C
 int mpidbg_request_handle_free(struct mpidbg_request_handle_t *handle);
