@@ -41,13 +41,13 @@ MPI_Isend(buf, count, type, ...);
 ```
 > What is the content of `buf`?
 
-* Basically allow a typecase like: (type[count])buf
+* **Basically allow a typecast like: (type[count])buf**
   * type-map: {MPI_INT: 0, MPI_FLOAT: 8, ...}
   * MPI basic type -> base language type (int/float + size)
   * nested type definition:
     type = { type1: 0, type2*20: 100, type3: 200 }
     type1 = MPI_INT
-    type2 = { , , }
+    type2 = { MPI_INT:0, MPI_FLOAT:8, MPI_INT:16}
   * MPI_Type_get_envelope : length of the info arrays, kind of type
   * MPI_Type_get_contents : info arrays
 
@@ -55,10 +55,10 @@ MPI_Isend(buf, count, type, ...);
 
 
 ## Communicator
-* Which process is the receiver of a message?
+* **Which process is the receiver/sender/root rank in MPI communication?**
 * Group processes by communicator:
   * Allow setting breakpoints for processes of a communicator
-  * Use communicator information in watchpoints?
+  * Use communicator information in watchpoints / conditional breakpoints?
 
 
 ## Provide MQD functionality
