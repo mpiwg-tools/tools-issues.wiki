@@ -186,13 +186,16 @@ mpidbg_request_query_basic(struct mpidbg_request_handle_t *handle,
 );
 ```
 
+
+
+
 with:
 ```C
 enum mpidbg_request_info_bitmap_t {
 //
-  MPIDBG_REQUEST_INFO_INITIALIZED = 0x1,
-  MPIDBG_REQUEST_INFO_ACTIVE = 0x2,
-  MPIDBG_REQUEST_INFO_COMPLETED = 0x4,
+  MPIDBG_REQUEST_INFO_ACTIVE = 0x1,
+  MPIDBG_REQUEST_INFO_PERSISTENT = 0x2,
+  MPIDBG_REQUEST_INFO_PARTITIONED = 0x4,
 
   MPIDBG_REQUEST_INFO_NULL,
 // p2p communication
@@ -215,6 +218,50 @@ enum mpidbg_request_info_bitmap_t {
   MPIDBG_REQUEST_INFO_GREQUEST_START, ...
 };
 ```
+
+P2P query function:
+```C
+mpidbg_request_query_p2p_info(struct mpidbg_request_handle_t *handle,
+                              mqs_taddr_t *buf, 
+                              int* count, 
+                              struct mpidbg_datatype_handle_t *datatype, 
+                              int* peer,
+                              int* tag, 
+                              struct mpidbg_comm_handle_t *comm                           
+);
+```
+
+Collective query function:
+
+mpidbg_request_query_collective_size_info(struct mpidbg_request_handle_t *handle,
+                          int64 *num_sendcounts,
+                          int64 *num_sdispls,
+                          int64 *num_sendtypes,
+                          int64 *num_recvcounts,
+                          int64 *num_rdispls,
+                          int64 *num_recvtypes);
+
+mpidbg_request_query_collective_info(struct mpidbg_request_handle_t *handle,
+                          mqs_taddr_t *sendbuf, 
+                          int64 max_sendcounts,
+                          int64 max_sdispls,
+                          int64 max_sendtypes,
+                          int64 max_recvcounts,
+                          int64 max_rdispls,
+                          int64 max_recvtypes,
+                          mqs_taddr_t *sendcounts[],                     // len: 1 or size(comm)
+                          mqs_taddr_t *sdispls[],                        // len: 1 or size(comm) 
+                          struct mpidbg_datatype_handle_t * sendtypes[], // len: 1 or size(comm)
+                          mqs_taddr_t *recvbuf,
+                          mqs_taddr_t *recvcounts[],                     // len: 1 or size(comm)
+                          mqs_taddr_t *rdispls[],                        // len: 1 or size(comm)
+                          struct mpidbg_datatype_handle_t * recvtypes[], // len: 1 or size(comm)
+                          struct mpidbg_op_handle_t * op, 
+                          int root,  
+                          struct mpidbg_comm_handle_t * comm);
+
+
+
 
 Free a handle returned by the mpidbg_request_query() function.
 ```C
