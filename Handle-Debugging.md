@@ -3,6 +3,13 @@ Based on https://github.com/jsquyres/ompi/blob/topic/mpiforum-tools-wg-handle-in
 - [[Bootstrapping|Handle Debugging:Bootstrapping]] (C&P from OMPD)
 - [[Debugger-provided Callbacks|Handle Debugging:Debugger-provided Callbacks]] (OMPD will add callbacks for stepping)
 - [[Queries|Handle Debugging:Queries]]
+  - [[Communicator queries|Handle Debugging:Communicator queries]]
+  - [[Request queries|Handle Debugging:Request queries]]
+  - [[Status queries|Handle Debugging:Status queries]]
+  - [[Type queries|Handle Debugging:Type queries]]
+  - [[File queries|Handle Debugging:File queries]]
+  - [[Window queries|Handle Debugging:Window queries]]
+  - [[Group queries|Handle Debugging:Group queries]]
 
 - Identify internal MPI threads?
 
