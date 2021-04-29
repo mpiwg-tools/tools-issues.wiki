@@ -9,6 +9,19 @@ int mpidbg_type_query(mqs_process *process,
                       struct mpidbg_type_handle_t **handle);  // The debugging handle
 ```
 
+```C
+int mpidbg_type_query_by_name(mqs_process *process,
+                      const char* name, // The MPI handle
+                      int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
+                      struct mpidbg_type_handle_t **handle);  // The debugging handle
+```
+
+
+Free a handle returned by the mpidbg_type_query() function.
+```C
+int mpidbg_type_handle_free(struct mpidbg_type_handle_t *handle);
+```
+
 Function to query the list of predefined data types
 ```C
 int mpidbg_type_query_predefined_map(mqs_process *process,
@@ -75,9 +88,4 @@ int mpidbg_type_query_combiner(
 
 
 
-
-Free a handle returned by the mpidbg_type_query() function.
-```C
-int mpidbg_type_handle_free(struct mpidbg_type_handle_t *handle);
-```
 
