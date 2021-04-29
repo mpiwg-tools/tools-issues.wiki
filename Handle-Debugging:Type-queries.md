@@ -9,10 +9,12 @@ int mpidbg_type_query(mqs_process *process,
                       struct mpidbg_type_handle_t **handle);  // The debugging handle
 ```
 
+Break at MPI_Send, if sendtype == MPI_INTEGER.
+
+Function to query a Type debugging handle by name (e.g. MPI_INTEGER):
 ```C
 int mpidbg_type_query_by_name(mqs_process *process,
                       const char* name, // The MPI handle
-                      int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                       struct mpidbg_type_handle_t **handle);  // The debugging handle
 ```
 
@@ -61,6 +63,7 @@ int mpidbg_type_query_basic(
                       int64 *type_extent,                       // or in a separate query
                       int64 *type_real_extent,                  // or in a separate query
                       int64 *type_fortran_handle,
+                      int64 *type_fortran90_handle, /* might this be different? */
                       mqs_taddr_t *type_c_handle,
                       /*mqs_taddr_t *type_cxx_handle,   was deprecated and removed*/
 ?                      struct mpidbg_keyvalue_pair_t **comm_extra_info);
