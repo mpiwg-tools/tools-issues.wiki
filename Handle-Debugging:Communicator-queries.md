@@ -12,7 +12,14 @@ int mpidbg_comm_query(mqs_process *process,
                       mqs_taddr_t comm,
                       struct mpidbg_comm_handle_t **handle);
 ```
-Free a handle returned by the mpidbg_comm_query() function.
+
+Function to query a Comm debugging handle by name (e.g. MPI_COMM_WORLD):
+```C
+int mpidbg_comm_query_by_name(mqs_process *process,
+                      const char* name,
+                      struct mpidbg_comm_handle_t **handle);
+```
+Free a handle returned by the mpidbg_comm_query() function or any other query function.
 ```C
 int mpidbg_comm_handle_free(struct mpidbg_comm_handle_t *handle);
 ```
