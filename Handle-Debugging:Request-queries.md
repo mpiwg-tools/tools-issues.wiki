@@ -80,6 +80,7 @@ mpidbg_request_query_p2p_info(struct mpidbg_request_handle_t *handle,
 
 Collective query function:
 
+```C
 mpidbg_request_query_collective_size_info(struct mpidbg_request_handle_t *handle,
                           int64 *num_sendcounts,
                           int64 *num_sdispls,
@@ -106,6 +107,7 @@ mpidbg_request_query_collective_info(struct mpidbg_request_handle_t *handle,
                           struct mpidbg_op_handle_t * op, 
                           int root,  
                           struct mpidbg_comm_handle_t * comm);
+```
 
 
 
