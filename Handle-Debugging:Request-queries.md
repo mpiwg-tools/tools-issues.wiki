@@ -110,6 +110,33 @@ mpidbg_request_query_collective_info(struct mpidbg_request_handle_t *handle,
 ```
 
 
+File query function:
+
+```C
+mpidbg_request_query_file_info(struct mpidbg_request_handle_t *handle,
+                          struct mpidbg_file_handle_t * file, 
+                          mqs_taddr_t *offset, 
+                          mqs_taddr_t *buf, 
+                          struct mpidbg_datatype_handle_t * datatype);
+```
+
+Communicator query function:
+
+```C
+MPI_Comm_idup(comm, info, newcomm, request);
+MPI_Comm_free(comm)
+MPI_Wait(request)
+
+```
+
+
+```C
+mpidbg_request_query_comm_info(struct mpidbg_request_handle_t *handle,
+                          struct mpidbg_comm_handle_t * newcomm);
+```
+
+
+
 
 
 Free a handle returned by the mpidbg_request_query() function.
