@@ -24,7 +24,7 @@ int mpidbg_request_query(mqs_process *process,
                          mqs_taddr_t request,
                          struct mpidbg_request_handle_t **handle);
 ```
-Basic query function:
+### Basic query function:
 ```C
 mpidbg_request_query_basic(struct mpidbg_request_handle_t *handle,
                            enum mpidbg_request_info_bitmap_t *request_bitflags,
@@ -66,7 +66,7 @@ enum mpidbg_request_info_bitmap_t {
 };
 ```
 
-P2P query function:
+### P2P query function:
 ```C
 mpidbg_request_query_p2p_info(struct mpidbg_request_handle_t *handle,
                               mqs_taddr_t *buf, 
@@ -78,7 +78,7 @@ mpidbg_request_query_p2p_info(struct mpidbg_request_handle_t *handle,
 );
 ```
 
-Collective query function:
+### Collective query function:
 
 ```C
 mpidbg_request_query_collective_size_info(struct mpidbg_request_handle_t *handle,
@@ -110,7 +110,7 @@ mpidbg_request_query_collective_info(struct mpidbg_request_handle_t *handle,
 ```
 
 
-File query function:
+### File query function:
 
 ```C
 mpidbg_request_query_file_info(struct mpidbg_request_handle_t *handle,
@@ -120,15 +120,15 @@ mpidbg_request_query_file_info(struct mpidbg_request_handle_t *handle,
                           struct mpidbg_datatype_handle_t * datatype);
 ```
 
-Communicator query function:
+### Communicator query function:
+MPI source Example:
 
 ```C
 MPI_Comm_idup(comm, info, newcomm, request);
 MPI_Comm_free(comm)
 MPI_Wait(request)
-
 ```
-
+Question to the forum: Is the newcomm variable initialized after `MPI_Comm_idup` returns? Can the application copy the handle after this function?
 
 ```C
 mpidbg_request_query_comm_info(struct mpidbg_request_handle_t *handle,
