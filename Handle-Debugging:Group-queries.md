@@ -1,1 +1,23 @@
 ## Group queries
+
+```C
+int mpidbg_group_query(mqs_process *process,
+                      mqs_taddr_t group,
+                      struct mpidbg_group_handle_t **handle);
+```
+
+
+Intra-communicator: only local group, remote group is NULL
+Inter-communicator: local and remote group
+
+```C
+int mpidbg_comm_query_group(const struct mpidbg_comm_handle_t *comm_handle,
+                      struct mpidbg_group_handle_t **local_group_handle,
+                      struct mpidbg_group_handle_t **remote_group_handle);
+```
+
+TODO: Are MPI groups really namespaced into sessions? Could two sessions hand out the same group handle to represent the same p-set?
+
+
+
+
