@@ -23,6 +23,7 @@ int mpidbg_session_query_num_psets(struct mpidbg_session_handle_t *handle,
 
 
 pset is allocated using the alloc callback, caller must free the buffer.
+
 Example for pset: "mpi://WORLD"
 ```C
 int mpidbg_session_query_nth_pset(struct mpidbg_session_handle_t *handle,
