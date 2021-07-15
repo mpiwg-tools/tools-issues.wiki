@@ -40,7 +40,7 @@ int mpidbg_session_query_group_for_pset(struct mpidbg_session_handle_t *handle,
 * How can one process talk about / identify other MPI processes?
 * **Provide MPIR equivalent information for each session?**
 * Alternatively use PMIX to get process information?
-* -> For now we assume the row in the MPIR table is sufficient for mpidbg_process_t
+* -> For now we assume the row in a session-specific MPIR table is sufficient for mpidbg_process_t
 
 
 
