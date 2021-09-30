@@ -18,7 +18,7 @@ int mpidbg_comm_query_group(const struct mpidbg_comm_handle_t *comm_handle,
 
 TODO: Are MPI groups really namespaced into sessions? Could two sessions hand out the same group handle to represent the same p-set?
 
-`mpidbg_process_t` might need to include information about session, rank/id to identify process with help of MPIR/PMIX
+`mpidbg_process_t` might need to include information about session, rank/id to identify process with help of MPIR/PMIX 
 ```C
 int mpidbg_comm_query_procs(const struct mpidbg_group_handle_t *handle,
                             int *group_num_procs,
