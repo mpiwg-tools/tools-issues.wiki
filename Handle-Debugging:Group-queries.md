@@ -26,4 +26,4 @@ int mpidbg_comm_query_procs(const struct mpidbg_group_handle_t *handle,
 ```
 
 
-
+- Queries about constructed groups / "implicit" groups
