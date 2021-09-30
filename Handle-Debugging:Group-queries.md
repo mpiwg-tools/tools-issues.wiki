@@ -16,7 +16,7 @@ int mpidbg_comm_query_group(const struct mpidbg_comm_handle_t *comm_handle,
                       struct mpidbg_group_handle_t **remote_group_handle);
 ```
 
-TODO: Are MPI groups really namespaced into sessions? Could two sessions hand out the same group handle to represent the same p-set? I.e, does a query "from which session is a handle derived?" make sense?
+TODO: Are MPI groups really namespaced into sessions? Could two sessions hand out the same group handle to represent the same p-set? I.e, does a query "from which session is a group handle derived?" make sense?
 
 `mpidbg_process_t` might need to include information about session, rank/id to identify process with help of MPIR/PMIX 
 ```C
