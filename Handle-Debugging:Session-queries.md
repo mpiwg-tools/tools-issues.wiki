@@ -27,8 +27,11 @@ pset is allocated using the alloc callback, caller must free the buffer.
 Example for pset: "mpi://WORLD"
 ```C
 int mpidbg_session_query_nth_pset(struct mpidbg_session_handle_t *handle,
-                      char **pset);
+                      int nth_pset,
+                      const char **pset);
 ```
+pset argument is callee allocated (using the callback). Tool (caller) is responsible to free the memory.
+
 
 ```C
 int mpidbg_session_query_group_for_pset(struct mpidbg_session_handle_t *handle,
