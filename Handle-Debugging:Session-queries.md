@@ -53,3 +53,9 @@ Free a handle returned by the mpidbg_session_query() function or any other query
 ```C
 int mpidbg_session_handle_free(struct mpidbg_session_handle_t *handle);
 ```
+
+
+Handles unique to a session:
+* group
+* comm
+* request
