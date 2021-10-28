@@ -27,3 +27,11 @@ int mpidbg_comm_query_procs(const struct mpidbg_group_handle_t *handle,
 
 
 - Queries about constructed groups / "implicit" groups
+
+
+Query a handle returned by mpidbg_group_query() or other functions and, if found and
+   valid, return the session this group was derived from
+```C
+int mpidbg_group_query_session(struct mpidbg_group_handle_t *handle,
+                              struct mpidbg_session_handle_t **comm_session);
+```
