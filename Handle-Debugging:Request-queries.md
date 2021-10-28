@@ -143,3 +143,12 @@ Free a handle returned by the mpidbg_request_query() function.
 ```C
 int mpidbg_request_handle_free(struct mpidbg_request_handle_t *handle);
 ```
+
+### Session query function:
+
+Query a handle returned by mpidbg_request_query() and, if found and
+   valid, return the session this communicator was derived from
+```C
+int mpidbg_request_query_session(struct mpidbg_request_handle_t *handle,
+                                 struct mpidbg_session_handle_t **request_session);
+```
