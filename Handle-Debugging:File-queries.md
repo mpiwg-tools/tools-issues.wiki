@@ -42,7 +42,7 @@ int mpidbg_file_query_basic(
                       mqs_taddr_t *file_c_handle);
 ```
 
-
+TODO: define `mpidbg_offset_t` large enough to store offsets into files (64-bit even on 32-bit target systems)
 
 
 ### Session query function:
