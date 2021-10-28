@@ -150,3 +150,10 @@ int mpidbg_comm_query_derived(struct mpidbg_comm_handle_t *handle,
                               int *comm_num_derived_windows,
                               mqs_taddr_t **comm_derived_windows);
 ```
+
+Query a handle returned by mpidbg_comm_query() and, if found and
+   valid, return the session this communicator was derived from
+```C
+int mpidbg_comm_query_derived(struct mpidbg_comm_handle_t *handle,
+                              struct mpidbg_session_handle_t **comm_session);
+```
