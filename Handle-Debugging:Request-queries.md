@@ -135,9 +135,11 @@ mpidbg_request_query_comm_info(struct mpidbg_request_handle_t *handle,
                           struct mpidbg_comm_handle_t * newcomm);
 ```
 
+22/01/20 discussion: The newcomm handle would be marked as "incompletely created". Only limited information can be expected from such handle.
+The goal of this API is to reuse functionality already defined for comm handles.
 
 
-
+### Free function:
 
 Free a handle returned by the mpidbg_request_query() function.
 ```C
