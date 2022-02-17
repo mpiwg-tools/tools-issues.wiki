@@ -5,6 +5,7 @@ Based on https://github.com/jsquyres/ompi/blob/topic/mpiforum-tools-wg-handle-in
 - [[Queries|Handle Debugging:Queries]]
   - [[Communicator queries|Handle Debugging:Communicator queries]]
   - [[Request queries|Handle Debugging:Request queries]]
+  - [[Op queries|Handle Debugging:Op queries]]
   - [[Status queries|Handle Debugging:Status queries]]
   - [[Type queries|Handle Debugging:Type queries]]
   - [[File queries|Handle Debugging:File queries]]
