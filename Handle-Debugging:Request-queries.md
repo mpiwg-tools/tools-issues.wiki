@@ -41,8 +41,9 @@ with:
 enum mpidbg_request_info_bitmap_t {
 //
   MPIDBG_REQUEST_INFO_ACTIVE = 0x1,
-  MPIDBG_REQUEST_INFO_PERSISTENT = 0x2,
-  MPIDBG_REQUEST_INFO_PARTITIONED = 0x4,
+  MPIDBG_REQUEST_INFO_COMPLETED = 0x2,
+  MPIDBG_REQUEST_INFO_PERSISTENT = 0x4,
+  MPIDBG_REQUEST_INFO_PARTITIONED = 0x8,
 
   MPIDBG_REQUEST_INFO_NULL,
 // p2p communication
@@ -70,10 +71,10 @@ enum mpidbg_request_info_bitmap_t {
 ```C
 mpidbg_request_query_p2p_info(struct mpidbg_request_handle_t *handle,
                               mqs_taddr_t *buf, 
-                              int* count, 
+                              int64* count, 
                               struct mpidbg_datatype_handle_t *datatype, 
-                              int* peer,
-                              int* tag, 
+                              int64* peer,
+                              int64* tag, 
                               struct mpidbg_comm_handle_t *comm                           
 );
 ```
@@ -120,6 +121,37 @@ mpidbg_request_query_file_info(struct mpidbg_request_handle_t *handle,
                           struct mpidbg_datatype_handle_t * datatype);
 ```
 
+### RMA query function:
+MPI source Example:
+
+```C
+MPI_RPUT(origin_addr, origin_count, origin_datatype, target_rank, target_disp,
+target_count, target_datatype, win, request);
+MPI_RGET(origin_addr, origin_count, origin_datatype, target_rank, target_disp,
+target_count, target_datatype, win, request)
+MPI_RACCUMULATE(origin_addr, origin_count, origin_datatype, target_rank, target_disp,
+target_count, target_datatype, op, win, request)
+MPI_RGET_ACCUMULATE(origin_addr, origin_count, origin_datatype, result_addr,
+result_count, result_datatype, target_rank, target_disp, target_count,
+target_datatype, op, win, request)
+```
+
+```C
+mpidbg_request_query_rma_info(struct mpidbg_request_handle_t *handle,
+                          mqs_taddr_t *origin_addr,
+                          int64 *origin_count,
+                          struct mpidbg_datatype_handle_t * origin_datatype,
+                          mqs_taddr_t *result_addr,
+                          int64 *result_count,
+                          struct mpidbg_datatype_handle_t * result_datatype,
+                          int64 *target_rank,
+                          mqs_taddr_t *target_displ,
+                          int64 *target_count,
+                          struct mpidbg_datatype_handle_t * target_datatype,
+                          struct mpidbg_op_handle_t * op,
+                          struct mpidbg_win_handle_t * win);
+```
+
 ### Communicator query function:
 MPI source Example:
 
@@ -138,6 +170,24 @@ mpidbg_request_query_comm_info(struct mpidbg_request_handle_t *handle,
 22/01/20 discussion: The newcomm handle would be marked as "incompletely created". Only limited information can be expected from such handle.
 The goal of this API is to reuse functionality already defined for comm handles.
 
+
+### Generalized requests query function:
+MPI source Example:
+
+See Example 13.1 in MPI-4.0
+```C
+MPI_Grequest_start(query_fn, free_fn, cancel_fn, NULL, request);
+/// do some work until
+MPI_Grequest_complete(request);
+```
+
+```C
+mpidbg_request_query_grequest_info(struct mpidbg_request_handle_t *handle,
+                          mqs_taddr_t *query_fn,
+                          mqs_taddr_t *free_fn,
+                          mqs_taddr_t *cancel_fn,
+                          mqs_taddr_t *extra_state);
+```
 
 ### Free function:
 
