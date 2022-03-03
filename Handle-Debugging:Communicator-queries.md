@@ -9,7 +9,8 @@ Query a specific MPI_Comm handle and, if found and valid, return a
    handle.
 ```C
 int mpidbg_comm_query(mqs_process *process,
-                      mqs_taddr_t comm,
+                      langHandle comm,  // The MPI handle (see mpidbg_type_query)
+                      int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                       struct mpidbg_comm_handle_t **handle);
 ```
 
