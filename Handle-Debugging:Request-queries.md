@@ -21,7 +21,8 @@ These functions are analogous to the mpidbg_comm_* functions, but
    for MPI_Request. 
 ```C
 int mpidbg_request_query(mqs_process *process,
-                         mqs_taddr_t request,
+                         langHandle request,  // The MPI handle (see mpidbg_type_query)
+                         int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                          struct mpidbg_request_handle_t **handle);
 ```
 ### Basic query function:
