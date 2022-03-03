@@ -3,7 +3,8 @@ These functions are analogous to the mpidbg_comm_* functions, but
    for MPI_Status. 
 ```C
 int mpidbg_status_query(mqs_process *process,
-                        mqs_taddr_t status,
+                        mqs_taddr_t status,  // Address of the MPI_status 
+                        int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                         struct mpidbg_status_handle_t **handle);
 ```
 Free a handle returned by the mpidbg_status_query() function.
