@@ -28,7 +28,7 @@ Function to query the list of predefined data types
 ```C
 int mpidbg_type_query_predefined_map(mqs_process *process,
                                     struct mpidbg_name_map_t **mpidbg_type_name_map,
-                                    int *num_elements);
+                                    int64 *num_elements);
 
 enum mpidbg_type_bitmap_t{
   MPIDBG_TYPE_KIND_INT = 0x1,
@@ -49,7 +49,7 @@ struct mpidbg_name_map_t {
        is no corresponding back-end object. */
     mqs_taddr_t type_c_handle; // allways C handle value
     int64 type_fortran_handle;
-    enum mpidbg_type_kind_t kind;
+    enum mpidbg_type_bitmap_t kind;
 };
 ```
 
