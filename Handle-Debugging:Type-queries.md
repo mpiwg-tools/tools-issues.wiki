@@ -43,7 +43,8 @@ enum mpidbg_type_bitmap_t{
 struct mpidbg_name_map_t {
     /* Name of the handle */
     char *map_name;
-
+    /* Size of the datatype in byte */
+    int size;
     /* Handle that the name corresponds to.  Will be 0/NULL if there
        is no corresponding back-end object. */
     mqs_taddr_t type_c_handle; // allways C handle value
