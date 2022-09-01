@@ -4,6 +4,6 @@ This page is meant for background information and discussion of solutions for ht
 
 tbd.
 
-## Poposed solutions
+## Proposed solutions
 
 tbd.
