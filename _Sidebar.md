@@ -4,7 +4,7 @@
 ##### Active Topics
 * [[Interface to Replace PMPI]]
 * [[Process Acquisition Interface]]
-* [[MPI_T Events]]
+* [[Robust Handle Conversions for MPI_T Events]]
 * [[Handle Debugging]]
 
 ##### Working-group Issues
