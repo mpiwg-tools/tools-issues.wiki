@@ -1,4 +1,5 @@
 ## Request queries
+### Use cases
 What to solve:
 ```C
 typedef ompi_request_.._t * MPI_Request;
@@ -25,6 +26,36 @@ int mpidbg_request_query(mqs_process *process,
                          int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                          struct mpidbg_request_handle_t **handle);
 ```
+#### Discussion about information on partitioned p2p communication
+
+```C
+MPI_Psend_init(buffer, partitions, COUNT, MPI_DOUBLE, dest, tag,
+                MPI_COMM_WORLD, MPI_INFO_NULL, &request);
+// for(){ // multiple iterations
+MPI_Start(&request);
+for(i = 0; i < partitions-1; ++i)
+{
+     MPI_Pready(i, request);
+}
+MPI_Test(&request, &flag, MPI_STATUS_IGNORE); // flag will always be 0
+MPI_Pready(partitions-1, request);
+MPI_Wait(&request, MPI_STATUS_IGNORE);
+// }
+MPI_Request_free(&request);
+```
+Use case: If waiting on a partitioned communication request blocks: Are all partitions marked ready?
+
+Can we query more details about the state of partitions? -> In general the implementation does not need to maintain a list of active partitions. Could implement Pready with a single counter and send out all data when everything is ready.
+
+Can we query the number of active partitions? -> probably?
+
+Can we query whether none, some or all partitions are active? -> hopefully :)
+
+
+
+
+
+
 ### Basic query function:
 ```C
 mpidbg_request_query_basic(struct mpidbg_request_handle_t *handle,
