@@ -12,6 +12,7 @@ Based on https://github.com/jsquyres/ompi/blob/topic/mpiforum-tools-wg-handle-in
   - [[Window queries|Handle Debugging:Window queries]]
   - [[Group queries|Handle Debugging:Group queries]]
   - [[Session queries|Handle Debugging:Session queries]]
+  - [[Error queries|Handle Debugging:Error queries]]
 
 - Identify internal MPI threads?
 
