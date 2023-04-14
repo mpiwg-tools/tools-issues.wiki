@@ -20,13 +20,14 @@ Copy/adapt from the OpenMP document:
 * 20.5.3 Thread and Signal Safety
 * 20.5.4 Address Space Information
   * MPI process information (there might be multiple mpi processes within an OS process)
-```
+```c
 ompd_rc_t mpidbg_process_initialize(
   mpidbg_address_space_context_t *context,
   mpidbg_mpi_process_handle_t **array_of_mpi_process_handles, // callee allocated list using the alloc callback. caller will free this memory
   int *num_mpi_processes // number of mpi processes within the given address space
 );
 ```
+*
   * Add query to identify the threads connected to an MPI-processes
 * 20.5.5 Thread Handles
   * 20.5.5.2 ompd_get_thread_handle (needed, if implementations might store relevant information in TLS)
