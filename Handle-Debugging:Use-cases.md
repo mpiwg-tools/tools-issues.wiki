@@ -53,6 +53,10 @@ MPI_Isend(buf, count, type, ...);
 
 * Provide access to the MPI view on data
 
+## RMA
+
+* show buffer content (similar to P2P, but based on Window information)
+* Window properties
 
 ## Communicator
 * **Which process is the receiver/sender/root rank in MPI communication?**
@@ -61,8 +65,18 @@ MPI_Isend(buf, count, type, ...);
   * Use communicator information in watchpoints / conditional breakpoints?
 * MPI Process is not necessarily a OS process - might be OS thread
 
+## Conditional breakpoints:
+* break on `MPI_Bcast` not using `MPI_COMM_WORLD`
+* break, if an `MPI_Send` is sending `23` as the 42nd value.
+
 ## MPI 4.0: Sessions
 * Identify the session some MPI stuff belongs to.
 
 
 ## Provide MQD functionality
+
+
+## Collective communication
+* What is the state of the communication? Which processes have contributed to the communication? What part of the data has arrived?
+* Which internal protocol is used?
+* Can this be done for blocking functions? Can this be done for non-blocking functions based on the request handle?
