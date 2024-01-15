@@ -2,11 +2,21 @@
 These functions are analogous to the mpidbg_comm_* functions, but
    for MPI_Datatype. 
 ```C
-typedef union langHandle {mqs_taddr_t cType, int64 fortranType} langHandle;
+//typedef union langHandle {mqs_taddr_t cType, int64 fortranType} langHandle;
+typedef langHandle mqs_taddr_t;
 int mpidbg_type_query(mqs_process *process,
                       langHandle type,  // The MPI handle
                       int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                       struct mpidbg_type_handle_t **handle);  // The debugging handle
+
+
+/*int mpidbg_ext_type_query(mqs_process *process,
+                      void* type,  // Pointer to the bytes of an MPI handle
+                      size_t length, // Size of the handle
+                      int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
+                      struct mpidbg_type_handle_t **handle);  // The debugging handle*/
+
+MPI_Send(... , type = MPI_INT, );
 ```
 
 Break at MPI_Send, if sendtype == MPI_INTEGER.
