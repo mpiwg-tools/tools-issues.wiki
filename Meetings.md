@@ -2,7 +2,7 @@
 
 ## Regular Weekly Meeting by Phone or Webex
 
-* Every Thursday 8am US Pacific, 11am US Eastern, 5pm MEZ
+* Every Monday, 10:00 AM Central Time (US and Canada)
 
     [Click here to get the meeting details](https://github.com/mpiwg-tools/mpi-standard/wiki)
 
