@@ -96,6 +96,9 @@ enum mpidbg_request_info_bitmap_t {
  
 // Generalized requests
   MPIDBG_REQUEST_INFO_GREQUEST_START, ...
+
+// Identify implementation dummy handle
+  MPIDBG_REQUEST_DUMMY
 };
 ```
 
