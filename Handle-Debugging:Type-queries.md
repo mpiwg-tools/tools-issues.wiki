@@ -100,6 +100,21 @@ int mpidbg_type_query_combiner(
 ```
 
 
+```C
+struct mpidbg_dict_item {mpidbg_attr; mpidbg_type type; int len; void* value};
+
+mpidbg_type_query_constructor{struct mpidbg_type_handle_t *handle,
+                              struct mpidbg_dict_item** result}
+
+For subarray type: 
+
+result = [{mpidbg_attr_ndims, mpidbg_int, 1, value=},
+{mpidbg_attr_arr_of_sizes, mpidbg_int_arr, 5, value=},
+{mpidbg_attr_arr_of_subsizes, mpidbg_int_arr, 5, value=},
+{mpidbg_attr_arr_of_starts, mpidbg_int_arr, 5, value=},
+{mpidbg_order, mpidbg_int, 1, value=},
+{mpidbg_oldtype, mpidbg_dtype, 1, value=}]
+```
 
 
 
