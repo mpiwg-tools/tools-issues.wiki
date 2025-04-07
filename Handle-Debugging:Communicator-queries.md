@@ -2,11 +2,11 @@
 
 ### Important substitutions
 
-- mqs_process -> mpid_process_t
+- mqs_process -> mpid_process_handle_t
 - mqs_taddr_t -> mpid_address_t
 
 ```
-typedef struct _mpid_process mpid_process_t
+typedef struct _mpid_process mpid_process_handle_t
 ```
 
 ### Interface
@@ -22,7 +22,7 @@ Query a specific MPI_Comm handle and, if found and valid, return a
 int mpid_comm_query(mpid_process_t *process,
                     langHandle comm,  // The MPI handle (see mpidbg_type_query)
                     int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
-                    struct mpid_comm_handle_t **handle);
+                    mpid_comm_handle_t **handle);
 ```
 
 Function to query a Comm debugging handle by name (e.g. MPI_COMM_WORLD):
