@@ -2,8 +2,8 @@
 
 ### Important substitutions
 
-- mqs_process -> mpid_process
-- mqs_taddr_t -> mpid_address
+- mqs_process -> mpid_process_t
+- mqs_taddr_t -> mpid_address_t
 
 ### Interface
 Query a specific MPI_Comm handle and, if found and valid, return a
@@ -15,7 +15,7 @@ Query a specific MPI_Comm handle and, if found and valid, return a
    freed.  This function should be invoked again to obtain a new
    handle.
 ```C
-int mpid_comm_query(mpid_process *process,
+int mpid_comm_query(mpid_process_t *process,
                     langHandle comm,  // The MPI handle (see mpidbg_type_query)
                     int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
                     struct mpid_comm_handle_t **handle);
