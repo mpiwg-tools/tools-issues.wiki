@@ -2,8 +2,8 @@
 
 ### Important substitutions
 
-- mqs_process -> mpi_d_process
-- mqs_taddr_t -> mpi_d_address
+- mqs_process -> mpid_process
+- mqs_taddr_t -> mpid_address
 
 ### Interface
 Query a specific MPI_Comm handle and, if found and valid, return a
