@@ -5,6 +5,10 @@
 - mqs_process -> mpid_process_t
 - mqs_taddr_t -> mpid_address_t
 
+```
+typedef struct _mpid_process mpid_process_t
+```
+
 ### Interface
 Query a specific MPI_Comm handle and, if found and valid, return a
    handle that can subsequently be queried for a variety of
