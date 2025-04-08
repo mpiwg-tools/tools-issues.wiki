@@ -2,7 +2,7 @@
 These functions are analogous to the mpid_comm_* functions, but
    for MPI_Win. 
 ```C
-int mpid_win_query(mpid_process *process,
+int mpid_win_query(mpid_process_handle_t *process,
                    mpid_address_t win,
                    mpid_win_handle_t **handle);
 ```

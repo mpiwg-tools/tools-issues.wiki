@@ -4,13 +4,13 @@ These functions are analogous to the mpid_comm_* functions, but
 ```C
 //typedef union langHandle {mpid_address_t cType, int64 fortranType} langHandle;
 typedef langHandle mpid_address_t;
-int mpid_type_query(mpid_process *process,
+int mpid_type_query(mpid_process_handle_t *process,
                     langHandle type,  // The MPI handle
                     int language, // mpid_TYPE_LANG_C or mpid_TYPE_LANG_FORTRAN 
                     mpid_type_handle_t **handle);  // The debugging handle
 
 
-/*int mpid_ext_type_query(mpid_process *process,
+/*int mpid_ext_type_query(mpid_process_handle_t *process,
                           void* type,  // Pointer to the bytes of an MPI handle
                           size_t length, // Size of the handle
                           int language, // mpid_TYPE_LANG_C or mpid_TYPE_LANG_FORTRAN 
@@ -23,7 +23,7 @@ Break at MPI_Send, if sendtype == MPI_INTEGER.
 
 Function to query a Type debugging handle by name (e.g. MPI_INTEGER):
 ```C
-int mpid_type_query_by_name(mpid_process *process,
+int mpid_type_query_by_name(mpid_process_handle_t *process,
                             const char* name, // The MPI handle
                             mpid_type_handle_t **handle);  // The debugging handle
 ```
@@ -36,7 +36,7 @@ int mpid_type_handle_free(mpid_type_handle_t *handle);
 
 Function to query the list of predefined data types
 ```C
-int mpid_type_query_predefined_map(mpid_process *process,
+int mpid_type_query_predefined_map(mpid_process_handle_t *process,
                                    mpid_name_map_t **mpid_type_name_map,
                                    int64 *num_elements);
 

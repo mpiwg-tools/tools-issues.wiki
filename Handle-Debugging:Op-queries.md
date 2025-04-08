@@ -18,7 +18,7 @@ Or: stopped at `MPI_Wait`, what op was used in the non-blocking reduction call?
 These functions are analogous to the mpid_comm_* functions, but
    for MPI_Op. 
 ```C
-int mpid_op_query(mpid_process *process,
+int mpid_op_query(mpid_process_handle_t *process,
                   langHandle op,  // The MPI handle
                   int language, // mpid_TYPE_LANG_C or mpid_TYPE_LANG_FORTRAN 
                   mpid_op_handle_t **handle,

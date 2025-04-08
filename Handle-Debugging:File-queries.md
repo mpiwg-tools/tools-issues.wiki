@@ -2,7 +2,7 @@
 These functions are analogous to the mpid_comm_* functions, but
    for MPI_File. 
 ```C
-int mpid_file_query(mpid_process *process,
+int mpid_file_query(mpid_process_handle_t *process,
                       mpid_address_t file,
                       mpid_file_handle_t **handle);
 ```

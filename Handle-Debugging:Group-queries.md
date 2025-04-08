@@ -1,7 +1,7 @@
 ## Group queries
 
 ```C
-int mpid_group_query(mpid_process *process,
+int mpid_group_query(mpid_process_handle_t *process,
                      mpid_address_t group,
                      mpid_group_handle_t **handle);
 ```

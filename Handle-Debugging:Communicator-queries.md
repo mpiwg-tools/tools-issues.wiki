@@ -6,7 +6,7 @@
 - mpid_address_t -> mpid_address_t
 
 ```
-typedef struct _mpid_process mpid_process_handle_t
+typedef struct _mpid_process_handle_t mpid_process_handle_t
 ```
 
 ### Interface
@@ -27,7 +27,7 @@ int mpid_comm_query(mpid_process_handle_t *process,
 
 Function to query a Comm debugging handle by name (e.g. MPI_COMM_WORLD):
 ```C
-int mpid_comm_query_by_name(mpid_process *process,
+int mpid_comm_query_by_name(mpid_process_handle_t *process,
                             const char* name,
                             mpid_comm_handle_t **handle);
 ```
