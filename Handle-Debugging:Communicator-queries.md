@@ -3,7 +3,7 @@
 ### Important substitutions
 
 - mqs_process -> mpid_process_handle_t
-- mqs_taddr_t -> mpid_address_t
+- mpid_address_t -> mpid_address_t
 
 ```
 typedef struct _mpid_process mpid_process_handle_t
@@ -19,9 +19,9 @@ Query a specific MPI_Comm handle and, if found and valid, return a
    freed.  This function should be invoked again to obtain a new
    handle.
 ```C
-int mpid_comm_query(mpid_process_t *process,
-                    langHandle comm,  // The MPI handle (see mpidbg_type_query)
-                    int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
+int mpid_comm_query(mpid_process_handle_t *process,
+                    langHandle comm,  // The MPI handle (see mpid_type_query)
+                    int language, // MPID_TYPE_LANG_C or MPID_TYPE_LANG_FORTRAN 
                     mpid_comm_handle_t **handle);
 ```
 
@@ -29,32 +29,32 @@ Function to query a Comm debugging handle by name (e.g. MPI_COMM_WORLD):
 ```C
 int mpid_comm_query_by_name(mpid_process *process,
                             const char* name,
-                            struct mpid_comm_handle_t **handle);
+                            mpid_comm_handle_t **handle);
 ```
-Free a handle returned by the mpidbg_comm_query() function or any other query function.
+Free a handle returned by the mpid_comm_query() function or any other query function.
 ```C
-int mpid_comm_handle_free(struct mpid_comm_handle_t *handle);
+int mpid_comm_handle_free(mpid_comm_handle_t *handle);
 ```
-Query a handle returned by mpidbg_comm_query() and, if found and
+Query a handle returned by mpid_comm_query() and, if found and
    valid, return basic information about the original communicator.
    All arrays returned in OUT variables are allocated by this
    function, but are the responsibility of the caller to be freed.
 ```C
-struct mpid_keyvalue_pair_t {
+mpid_keyvalue_pair_t {
     /* String key name */
     char *key_name;
     /* String value */
     char *value;
 };
 int mpid_comm_query_basic(
-                      struct mpid_comm_handle_t *handle,
-                      char **comm_name,
-                      enum mpid_comm_info_bitmap_t *comm_bitflags,
-                      int *comm_rank,
-                      int *comm_size,
-                      int *comm_fortran_handle,
-                      mpid_taddr_t *comm_cxx_handle,
-                      struct mpid_keyvalue_pair_t **comm_extra_info);
+    mpid_comm_handle_t *handle,
+    char **comm_name,
+    enum mpid_comm_info_bitmap_t *comm_bitflags,
+    int *comm_rank,
+    int *comm_size,
+    int *comm_fortran_handle,
+    mpid_address_t *comm_cxx_handle,
+    mpid_keyvalue_pair_t **comm_extra_info);
 ```
 With:
 ```C
@@ -106,11 +106,11 @@ Query a handle returned by mpid_comm_query() and, if found and
    All arrays returned in OUT variables are allocated by this
    function, but are the responsibility of the caller to be freed.
 ```C
-int mpid_comm_query_procs(struct mpid_comm_handle_t *handle,
+int mpid_comm_query_procs(mpid_comm_handle_t *handle,
                           int *comm_num_local_procs,
-                          struct mpid_process_t **comm_local_procs,
+                          mpid_process_handle_t **comm_local_procs,
                           int *comm_num_remote_procs,
-                          struct mpid_process_t **comm_remote_procs);
+                          mpid_process_handle_t **comm_remote_procs);
 ```
 Query a handle returned by mpid_comm_query() and, if found and
    valid, return information about the topology associated with the
@@ -119,7 +119,7 @@ Query a handle returned by mpid_comm_query() and, if found and
    communicators will still return MPID_SUCCESS but simply return a
    value of 0 in the comm_out_length OUT parameter.
 ```C
-int mpid_comm_query_topo(struct mpid_comm_handle_t *handle,
+int mpid_comm_query_topo(mpid_comm_handle_t *handle,
                          int *comm_out_length,
                          int **comm_cart_dims_or_graph_indexes,
                          int **comm_cart_periods_or_graph_edges);
@@ -128,44 +128,44 @@ Query a handle returned by mpid_comm_query() and, if found and
    valid, return information about the attributes associated with the
    communicator (if any).  It is not an error to call this function
    with communicators that do not have associated attributes; such
-   communicators will still return MPIDBG_SUCCESS but simply return a
+   communicators will still return mpid_SUCCESS but simply return a
    value of 0 in the comm_attrs_length OUT parameter.
 ```C
-int mpid_comm_query_attrs(struct mpidbg_comm_handle_t *comm_handle,
-                            int *comm_num_attrs,
-                            struct mpidbg_attribute_pair_t *comm_attrs);
+int mpid_comm_query_attrs(mpid_comm_handle_t *comm_handle,
+                          int *comm_num_attrs,
+                          mpid_attribute_pair_t *comm_attrs);
 
 ```
-Query a handle returned by mpidbg_comm_query() and, if found and
+Query a handle returned by mpid_comm_query() and, if found and
    valid, return an array of pending requests on this communicator.
    All arrays returned in OUT variables are allocated by this
    function, but are the responsibility of the caller to be freed.
 ```C
-int mpidbg_comm_query_requests(struct mpidbg_comm_handle_t *handle,
-                               int *comm_num_requests,
-                               mqs_taddr_t **comm_pending_requests);
+int mpid_comm_query_requests(mpid_comm_handle_t *handle,
+                             int *comm_num_requests,
+                             mpid_address_t **comm_pending_requests);
 ```
 alternative:
 ```C
-int mpidbg_comm_query_requests(struct mpidbg_comm_handle_t *handle,
-                               int *comm_num_requests,
-                               struct mpidbg_request_handle_t **comm_pending_requests);
+int mpid_comm_query_requests(mpid_comm_handle_t *handle,
+                             int *comm_num_requests,
+                             mpid_request_handle_t **comm_pending_requests);
 ```
 
-Query a handle returned by mpidbg_comm_query() and, if found and
+Query a handle returned by mpid_comm_query() and, if found and
    valid, return arrays of MPI_File and MPI_Win handles that were
    derived from this communicator.
 ```C
-int mpidbg_comm_query_derived(struct mpidbg_comm_handle_t *handle,
-                              int *comm_num_derived_files,
-                              mqs_taddr_t **comm_derived_files,
-                              int *comm_num_derived_windows,
-                              mqs_taddr_t **comm_derived_windows);
+int mpid_comm_query_derived(mpid_comm_handle_t *handle,
+                            int *comm_num_derived_files,
+                            mpid_address_t **comm_derived_files,
+                            int *comm_num_derived_windows,
+                            mpid_address_t **comm_derived_windows);
 ```
 
-Query a handle returned by mpidbg_comm_query() and, if found and
+Query a handle returned by mpid_comm_query() and, if found and
    valid, return the session this communicator was derived from
 ```C
-int mpidbg_comm_query_session(struct mpidbg_comm_handle_t *handle,
-                              struct mpidbg_session_handle_t **comm_session);
+int mpid_comm_query_session(mpid_comm_handle_t *handle,
+                            mpid_session_handle_t **comm_session);
 ```

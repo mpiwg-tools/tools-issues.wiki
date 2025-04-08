@@ -18,14 +18,14 @@ void foo(MPI_Datatype type){
 ## Status queries
 
 
-Life-time of MPI_Status is very limited, so have a query without allocating a debugging handle (`mpidbg_status_handle_t`):
+Life-time of MPI_Status is very limited, so have a query without allocating a debugging handle (`mpid_status_handle_t`):
 
 ```C
-int mpidbg_status_get_count_elements(mqs_process *process,
-                                     mqs_taddr_t status,  // Address of the MPI_status 
-                                     int language, // MPIDBG_TYPE_LANG_C or MPIDBG_TYPE_LANG_FORTRAN 
-                                     struct mpidbg_type_handle_t *type_handle, // debugging handle for the data type used in the receive call
-                                     int64 *count,
-                                     int64 *elements);
+int mpid_status_get_count_elements(mpid_process *process,
+                                   mpid_address_t status,  // Address of the MPI_status 
+                                   int language, // MPID_TYPE_LANG_C or MPID_TYPE_LANG_FORTRAN 
+                                   mpid_type_handle_t *type_handle, // debugging handle for the data type used in the receive call
+                                   int64 *count,
+                                   int64 *elements);
 ```
 count and elements might be NULL, if they are not of interest.
