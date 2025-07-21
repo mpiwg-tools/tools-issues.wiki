@@ -105,6 +105,94 @@ The MPI_T scope attribute of control variables is not related to this.
 
 **Proposal**: This could be returned as an 'info'-key
 
+## Event translation
+
+`MPI_T_event_get_info` returns (sometimes in multiple consecutive arguments) this information:
+
+  - event name (arguments: name, name_len)
+  - verbosity
+  - event buffer (arguments: array_of_datatypes, array_of_displacements, num_elements)
+  - enumtype
+  - info
+  - event description (arguments: desc, desc_len)
+  - bind
+
+This section proposes general rules for these attributes of the new event types.
+    
+### Event name
+See [Naming scheme](#Naming-scheme).
+
+### Verbosity
+
+The `COMM_REQ` and `COMM_MSG` events make only sense in their combination. 
+Therefore they should all have the same verbosity (A user still can filter by not registering callbacks for all events). 
+The `COMM_SEARCH` events are separate and could use a higher level. 
+
+**Proposal**: 
+  - Return `MPI_T_VERBOSITY_TUNER_BASIC` for the `COMM_REQ` and `COMM_MSG` events
+  - Return `MPI_T_VERBOSITY_TUNER_DETAIL` for the `COMM_SEARCH` events
+
+
+### Event buffer
+
+Inside a callback, following data can be read from an event:
+
+  - event buffer
+  - time stamp
+  - event source
+    
+Peruse events are much simpler. Events are just distinguished by their type. Via the event handle, callbacks have access to 
+
+  - the event type (via `PERUSE_Event_get`)
+  - the object (MPI_Comm) this callback was registered to (via `PERUSE_Event_object_get`)
+
+
+**In MPI_T, the bound MPI object (MPI_Comm) is given at creation of a  `MPI_T_event_registration` handle with `MPI_T_event_handle_alloc`.
+However, there is no API function to query the bound MPI object from a given registration handle. **
+
+**Proposal**: Empty, i.e. `num_elements == 0`
+
+### Enumtype
+Empty buffer, so enum type does not apply. 
+
+**Proposal**: `MPI_T_ENUM_NULL`
+
+
+### Info
+See [#Peruse-scope](#Peruse-Scope)
+
+**Proposal**: 
+  - search queue related events (`COMM_SEARCH_` prefix) provide a key 'QUEUE SCOPE' with possible values 'GLOBAL', 'PER_COMM', 'PER_SOURCE', 'PER_TAG', 'PER_PEER', 'UNDEFINED'
+  - leave additional keys  open to the implementation
+    
+### Bind
+
+The `bind` attribute tells to which type of MPI object an event is bound. This is one of `MPI_T_BIND_NO_OBJECT`, or `MPI_T_BIND_MPI_(COMM|DATATYPE|...)` for the respective handle types. 
+
+All Peruse events bind to a communicator. 
+
+**Proposal**: 
+  - `bind` is `MPI_T_BIND_MPI_COMM` for all events. 
+
+## Event definitions
+
+Descriptions of individual events as they would be put into the side-document.
+### EVENT_REQUEST_ACTIVATE
+
+Semantics: TODO
+
+| Attribute| Arguments | Value|
+| -------- | -------- | -------- |
+| Event name     | name, nam_len |"EVENT_REQUEST_ACTIVATE" |
+| Verbosity     | verbosity | MPI_T_VERBOSITY_TUNER_BASIC |
+| Event buffer | array_of_datatypes, array_of_displacements, num_elements | [], [], 0 |
+| Enumtype | enumtype | MPI_T_ENUM_NULL |
+| Info object | info | {} + implementation-defined |
+| Event description | desc, desc_len | "This event indicates that the MPI library starts processing that would lead to the message transfer specified by the user request." |
+| Bound to | bind | MPI_T_BIND_MPI_COMM |
+
+### ... similar for the other events
+
 # PVARs
 
 ## MPICH existing MPI_T
