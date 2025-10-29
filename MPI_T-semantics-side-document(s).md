@@ -159,20 +159,34 @@ Via the event handle, callbacks have access to
   - the object (MPI_Comm) this callback was registered to (via `PERUSE_Event_object_get`)
 
 The correlation id can be used to associate multiple events with the same MPI object (MPI_Request, MPI_Message, etc)
-
+Peruse does not constrain ids, except that they have to be unique for the lifetime of the associated object. 
+Correlation ids do not have to be (but can be) MPI handles.
 The spec argument contains values of arguments to the original MPI call
 
 
 **In MPI_T, the bound MPI object (MPI_Comm) is given at creation of a  `MPI_T_event_registration` handle with `MPI_T_event_handle_alloc`.
 However, there is no API function to query the bound MPI object from a given registration handle. **
 
-**Proposal**: The Peruse correlation id and spec have to be translated to an MPI_T event buffer (**Todo**)
+**Proposal**: 
+|Argument index | Argument name | Datatype in event buf | Datatype in application | Notes |
+| ------ | ------ | ------ | ------ | ------ |
+| 0 | Correlation ID | MPI_INT64_T | ? | Needs to be able to hold a pointer |
+| 1 | comm | MPI_INT | MPI_Comm | Needs MPI 5.0 handle serialization |
+| 2 | buf | MPI_INT64_T | void* |  Needs to be able to hold a pointer | 
+| 3 | count | MPI_INT | int | | 
+| 4 | datatype | MPI_INT | MPI_Datatype | Needs MPI 5.0 handle serialization |
+| 5 | peer | MPI_INT | int | |
+| 6 | tag | MPI_INT | int | | 
+| 7 | operation | MPI_INT | This should be an enum value |
+
+*Do we really need all that information?*
 
 ### Enumtype
-Empty buffer, so enum type does not apply. 
 
-**Proposal**: `MPI_T_ENUM_NULL`
-
+**Proposal**:
+Define an `MPI_T_enum` type `MPI_T_COMM_SPEC` (or whatever name) that describes the entries of the event buffer.
+`MPI_T_ENUM_GET_ITEM(MPI_T_COMM_SPEC, idx, &val, &name, &name_len)`
+should return in `val` the buffer index and in `name` the argument name above.
 
 ### Info
 See [#Peruse-scope](#Peruse-Scope)
