@@ -142,6 +142,8 @@ Inside a callback, following data can be read from an event:
   - event buffer
   - time stamp
   - event source
+
+Also, a pointer to user data defined at callback registration is passed to the callback.
     
 ##### Peruse: 
 
@@ -164,7 +166,7 @@ The spec argument contains values of arguments to the original MPI call
 **In MPI_T, the bound MPI object (MPI_Comm) is given at creation of a  `MPI_T_event_registration` handle with `MPI_T_event_handle_alloc`.
 However, there is no API function to query the bound MPI object from a given registration handle. **
 
-**Proposal**: **TBD**
+**Proposal**: The Peruse correlation id and spec have to be translated to an MPI_T event buffer (**Todo**)
 
 ### Enumtype
 Empty buffer, so enum type does not apply. 
