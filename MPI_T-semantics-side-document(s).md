@@ -177,7 +177,7 @@ However, there is no API function to query the bound MPI object from a given reg
 | 4 | datatype | MPI_INT | MPI_Datatype | Needs MPI 5.0 handle serialization |
 | 5 | peer | MPI_INT | int | |
 | 6 | tag | MPI_INT | int | | 
-| 7 | operation | MPI_INT | This should be an enum value |
+| 7 | operation | MPI_INT | - | An `MPI_T_enum` should be defined for this |
 
 *Do we really need all that information?*
 
