@@ -135,22 +135,36 @@ The `COMM_SEARCH` events are separate and could use a higher level.
 
 ### Event buffer
 
+##### MPI_T: 
+
 Inside a callback, following data can be read from an event:
 
   - event buffer
   - time stamp
   - event source
     
-Peruse events are much simpler. Events are just distinguished by their type. Via the event handle, callbacks have access to 
+##### Peruse: 
+
+Callbacks receive four arguments:
+  - The event handle
+  - An opaque correlation id
+  - A spec object
+  - User defined params (given at event registration) 
+
+Via the event handle, callbacks have access to 
 
   - the event type (via `PERUSE_Event_get`)
   - the object (MPI_Comm) this callback was registered to (via `PERUSE_Event_object_get`)
+
+The correlation id can be used to associate multiple events with the same MPI object (MPI_Request, MPI_Message, etc)
+
+The spec argument contains values of arguments to the original MPI call
 
 
 **In MPI_T, the bound MPI object (MPI_Comm) is given at creation of a  `MPI_T_event_registration` handle with `MPI_T_event_handle_alloc`.
 However, there is no API function to query the bound MPI object from a given registration handle. **
 
-**Proposal**: Empty, i.e. `num_elements == 0`
+**Proposal**: **TBD**
 
 ### Enumtype
 Empty buffer, so enum type does not apply. 
