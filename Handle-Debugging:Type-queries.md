@@ -98,22 +98,31 @@ int mpid_type_query_combiner(
         mpid_address_t array_of_type_mpi_handle[], // used to lookup predefined types in the map
         mpid_type_handle_t array_of_type_dbg_handle[] // used for further exploration);
 ```
-
+### More verbose representation of Derived datatypes
 
 ```C
-mpid_dict_item {mpid_attr; mpid_type type; int len; void* value};
+union mpid_value_union{
+  int integer;
+  int* int_array;
+  mpid_addr_t address;
+  mpid_addr_t* addr_array;
+  mpid_type_handle_t type;
+  mpid_type_handle_t* type_array;
+}
+
+struct mpid_dict_item {mpid_attr; mpid_type type; int len; mpid_value_union value};
 
 mpid_type_query_constructor{mpid_type_handle_t *handle,
                               mpid_dict_item** result}
 
 For subarray type: 
 
-result = [{mpid_attr_ndims, mpid_int, 1, value=},
-{mpid_attr_arr_of_sizes, mpid_int_arr, 5, value=},
-{mpid_attr_arr_of_subsizes, mpid_int_arr, 5, value=},
-{mpid_attr_arr_of_starts, mpid_int_arr, 5, value=},
-{mpid_order, mpid_int, 1, value=},
-{mpid_oldtype, mpid_dtype, 1, value=}]
+result = [{mpid_attr_ndims, mpid_int, 1, value.integer = 5},
+{mpid_attr_arr_of_sizes, mpid_int_arr, 5, value.int_array = [..]},
+{mpid_attr_arr_of_subsizes, mpid_int_arr, 5, value.int_array = [..]},
+{mpid_attr_arr_of_starts, mpid_int_arr, 5, value.int_array = [..]},
+{mpid_order, mpid_int, 1, value.int_array = [..]},
+{mpid_oldtype, mpid_dtype, 1, value.type = MPI_INT_HANDLE}]
 ```
 
 
